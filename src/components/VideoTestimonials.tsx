@@ -6,7 +6,7 @@ export const VideoTestimonials = () => {
   return (
     <section className="py-16 bg-muted/30">
       <div className="max-w-7xl mx-auto px-4">
-        <h3 className="text-3xl md:text-4xl font-light text-center mb-4 text-primary">
+        <h3 className="text-3xl md:text-4xl font-titillium font-bold text-center mb-4 text-primary">
           I <span className="font-bold">nostri clienti</span> raccontano come hanno{" "}
           <span className="font-bold">eliminato</span> l'<span className="font-bold">umidità</span> dalle loro case
         </h3>
