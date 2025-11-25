@@ -17,24 +17,28 @@ export const HumidityTypes = () => {
 
       <section className="py-16 bg-muted/30">
         <div className="container mx-auto px-4">
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             {/* Condensazione */}
             <div className="bg-background rounded-lg overflow-hidden shadow-lg">
+              <div className="p-6 pb-0">
+                <div className="bg-yellow-50 border-l-4 border-yellow-400 p-3 mb-4">
+                  <p className="text-base font-bold" style={{ color: '#d97706' }}>
+                    "Dì addio a muffe e cattivi odori nella tua casa"
+                  </p>
+                </div>
+              </div>
               <img 
                 src="https://cdn.lugc.link/831931a7-caf9-4964-ba08-4e4c0a12ce9f/-/preview/219x360/-/format/auto/"
                 alt="Condensazione"
                 className="w-full h-64 object-cover"
               />
               <div className="p-6">
-                <h3 className="text-2xl font-bold mb-4">Condensazione</h3>
                 <img 
                   src="https://cdn.lugc.link/d36c8ee7-596a-437c-8042-471e3b460123/-/preview/220x130/-/format/auto/"
                   alt="5 stelle"
                   className="mb-4 h-8"
                 />
-                <p className="font-semibold mb-4">
-                  Dì addio a muffe e cattivi odori nella tua casa
-                </p>
+                <h3 className="text-2xl font-bold mb-4">Condensazione</h3>
                 <div className="space-y-3">
                   <div className="flex items-start gap-2">
                     <Check className="w-5 h-5 text-accent flex-shrink-0 mt-0.5" />
@@ -56,23 +60,27 @@ export const HumidityTypes = () => {
               </div>
             </div>
 
-            {/* Capilarità */}
+            {/* Capillarità */}
             <div className="bg-background rounded-lg overflow-hidden shadow-lg">
+              <div className="p-6 pb-0">
+                <div className="bg-yellow-50 border-l-4 border-yellow-400 p-3 mb-4">
+                  <p className="text-base font-bold" style={{ color: '#d97706' }}>
+                    "La capillarità, l'umidità più comune nelle case"
+                  </p>
+                </div>
+              </div>
               <img 
                 src="https://cdn.lugc.link/b5962751-9232-46b2-8c8b-2074955b627f/-/crop/683x1101/0,0/-/preview/220x357/-/format/auto/"
-                alt="Capilarità"
+                alt="Capillarità"
                 className="w-full h-64 object-cover"
               />
               <div className="p-6">
-                <h3 className="text-2xl font-bold mb-4">Capillarità</h3>
                 <img 
                   src="https://cdn.lugc.link/d36c8ee7-596a-437c-8042-471e3b460123/-/preview/220x130/-/format/auto/"
                   alt="5 stelle"
                   className="mb-4 h-8"
                 />
-                <p className="font-semibold mb-4">
-                  La capillarità, l'umidità più comune nelle case
-                </p>
+                <h3 className="text-2xl font-bold mb-4">Capillarità</h3>
                 <div className="space-y-3">
                   <div className="flex items-start gap-2">
                     <Check className="w-5 h-5 text-accent flex-shrink-0 mt-0.5" />
@@ -90,23 +98,27 @@ export const HumidityTypes = () => {
               </div>
             </div>
 
-            {/* Filtrazioni */}
+            {/* Infiltrazioni */}
             <div className="bg-background rounded-lg overflow-hidden shadow-lg">
+              <div className="p-6 pb-0">
+                <div className="bg-yellow-50 border-l-4 border-yellow-400 p-3 mb-4">
+                  <p className="text-base font-bold" style={{ color: '#d97706' }}>
+                    "Le infiltrazioni, il maggior pericolo per la struttura del tuo edificio"
+                  </p>
+                </div>
+              </div>
               <img 
                 src="https://cdn.lugc.link/f509da22-81b1-4a5e-b0bd-39bf9b52085f/-/crop/686x1102/0,5/-/preview/220x359/-/format/auto/"
-                alt="Filtrazioni"
+                alt="Infiltrazioni"
                 className="w-full h-64 object-cover"
               />
               <div className="p-6">
-                <h3 className="text-2xl font-bold mb-4">Infiltrazioni</h3>
                 <img 
                   src="https://cdn.lugc.link/d36c8ee7-596a-437c-8042-471e3b460123/-/preview/220x130/-/format/auto/"
                   alt="5 stelle"
                   className="mb-4 h-8"
                 />
-                <p className="font-semibold mb-4">
-                  Le infiltrazioni, il maggior pericolo per la struttura del tuo edificio
-                </p>
+                <h3 className="text-2xl font-bold mb-4">Infiltrazioni</h3>
                 <div className="space-y-3">
                   <div className="flex items-start gap-2">
                     <Check className="w-5 h-5 text-accent flex-shrink-0 mt-0.5" />
@@ -119,36 +131,6 @@ export const HumidityTypes = () => {
                   <div className="flex items-start gap-2">
                     <Check className="w-5 h-5 text-accent flex-shrink-0 mt-0.5" />
                     <p className="text-sm">Fondamenta e muri indeboliti strutturalmente.</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            {/* Qualità dell'Aria */}
-            <div className="bg-background rounded-lg overflow-hidden shadow-lg">
-              <img 
-                src="https://cdn.lugc.link/97f1e5e2-e562-42f7-99c8-060c2d914d78/-/crop/686x1102/34,0/-/preview/222x358/-/format/auto/"
-                alt="Qualità dell'Aria"
-                className="w-full h-64 object-cover"
-              />
-              <div className="p-6">
-                <h3 className="text-2xl font-bold mb-4">Qualità dell'Aria</h3>
-                <img 
-                  src="https://cdn.lugc.link/d36c8ee7-596a-437c-8042-471e3b460123/-/preview/220x130/-/format/auto/"
-                  alt="5 stelle"
-                  className="mb-4 h-8"
-                />
-                <p className="font-semibold mb-4">
-                  Non lasciare che l'umidità influisca sulla salute dei tuoi cari
-                </p>
-                <div className="space-y-3">
-                  <div className="flex items-start gap-2">
-                    <Check className="w-5 h-5 text-accent flex-shrink-0 mt-0.5" />
-                    <p className="text-sm">La qualità dell'aria non contaminata è un fattore importante per la salute e il benessere.</p>
-                  </div>
-                  <div className="flex items-start gap-2">
-                    <Check className="w-5 h-5 text-accent flex-shrink-0 mt-0.5" />
-                    <p className="text-sm">L'inquinamento da Gas Radon di abitazioni e locali rappresenta un rischio per la salute.</p>
                   </div>
                 </div>
               </div>

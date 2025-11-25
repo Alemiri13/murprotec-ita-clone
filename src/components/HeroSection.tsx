@@ -41,57 +41,47 @@ export const HeroSection = () => {
   };
 
   return (
-    <section className="relative bg-gradient-to-r from-primary/90 to-primary overflow-hidden">
-      <picture className="absolute inset-0 opacity-40">
-        <source 
-          media="(max-width: 763px)" 
-          srcSet="https://cdn.lugc.link/c3a03bac-e3ca-4311-acfa-b83be3d8d83d/-/stretch/off/-/resize/x1017/-/format/auto/" 
-        />
-        <source 
-          media="(min-width: 764px)" 
-          srcSet="https://cdn.lugc.link/9a18d8d8-c8d7-4cdb-b66a-33457cc2c71c/-/stretch/off/-/resize/x688/-/format/auto/" 
-        />
-        <img 
-          src="https://cdn.lugc.link/9a18d8d8-c8d7-4cdb-b66a-33457cc2c71c/-/stretch/off/-/resize/x688/-/format/auto/"
-          alt=""
-          className="w-full h-full object-cover"
-        />
-      </picture>
+    <section className="relative overflow-hidden" style={{ backgroundColor: '#4a7ba7' }}>
+      <div 
+        className="absolute inset-0 opacity-30"
+        style={{
+          backgroundImage: 'url(https://cdn.lugc.link/9a18d8d8-c8d7-4cdb-b66a-33457cc2c71c/-/stretch/off/-/resize/x688/-/format/auto/)',
+          backgroundSize: 'cover',
+          backgroundPosition: 'center',
+        }}
+      />
       
-      <div className="container mx-auto px-4 py-12 relative z-10">
-        <div className="grid lg:grid-cols-2 gap-8 items-center">
-          <div className="text-primary-foreground">
-            <h1 className="text-4xl md:text-5xl font-bold mb-6 leading-tight">
-              Trattamenti definitivi contro l'umidità
-            </h1>
-            
-            <div className="space-y-3 mb-8">
-              <div className="flex items-center gap-3">
-                <div className="bg-accent rounded-full p-1">
-                  <Check className="w-5 h-5 text-accent-foreground" />
-                </div>
-                <span className="text-lg">Fino a 30 anni di garanzia certificata</span>
-              </div>
-              <div className="flex items-center gap-3">
-                <div className="bg-accent rounded-full p-1">
-                  <Check className="w-5 h-5 text-accent-foreground" />
-                </div>
-                <span className="text-lg">Oltre 70 anni di esperienza</span>
-              </div>
-              <div className="flex items-center gap-3">
-                <div className="bg-accent rounded-full p-1">
-                  <Check className="w-5 h-5 text-accent-foreground" />
-                </div>
-                <span className="text-lg">Più di 19.000 clienti soddisfatti nel 2025</span>
+      <div className="container mx-auto px-4 py-8 md:py-16 relative z-10">
+        <div className="grid lg:grid-cols-2 gap-8 items-start">
+          <div className="text-white space-y-6">
+            <div className="relative">
+              <img 
+                src="https://cdn.lugc.link/668db74d-a2bb-48aa-9b53-efd9a2e64f75/-/preview/352x357/-/format/auto/"
+                alt="Promozione Black Week"
+                className="w-full max-w-md"
+              />
+              <div className="mt-4">
+                <p className="text-sm font-semibold">Promoción válida del 7/11 al 1/12/2025</p>
+                <p className="text-xs">Condiciones en www.murprotec.es/blackweek25aniversario</p>
               </div>
             </div>
-
-            <div className="bg-primary-foreground/10 backdrop-blur-sm rounded-lg p-6 border border-primary-foreground/20">
-              <p className="text-lg italic">
-                "Con un trattamento di MURPROTEC, in soli 3-4 giorni in media, non soffrirai più 
-                di umidità e avrai una garanzia certificata per iscritto fino a 30 anni dalla 
-                compagnia leader del mercato."
-              </p>
+            
+            <div className="flex gap-4 items-center justify-center lg:justify-start">
+              <div className="text-center">
+                <div className="w-24 h-24 rounded-full bg-gray-700/50 flex items-center justify-center mb-2">
+                  <span className="text-xs font-bold">Condensación</span>
+                </div>
+              </div>
+              <div className="text-center">
+                <div className="w-24 h-24 rounded-full bg-gray-700/50 flex items-center justify-center mb-2">
+                  <span className="text-xs font-bold">Hongo Aspergillus</span>
+                </div>
+              </div>
+              <div className="text-center">
+                <div className="w-24 h-24 rounded-full bg-gray-700/50 flex items-center justify-center mb-2">
+                  <span className="text-xs font-bold">Manchas humedad y moho</span>
+                </div>
+              </div>
             </div>
           </div>
 
