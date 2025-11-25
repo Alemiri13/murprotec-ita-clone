@@ -51,53 +51,25 @@ export const HeroSection = () => {
         }}
       />
       
-      <div className="max-w-7xl mx-auto px-4 py-8 md:py-16 relative z-10">
-        <div className="grid lg:grid-cols-2 gap-8 items-start">
-          <div className="text-white space-y-6">
-            <h1 className="text-4xl md:text-5xl font-bold mb-6 leading-tight">
-              Trattamenti definitivi contro l'umidità
-            </h1>
-            
-            <div className="flex gap-4 items-center justify-center lg:justify-start flex-wrap">
-              <div className="text-center">
-                <div className="w-24 h-24 rounded-full bg-gray-700/50 flex items-center justify-center mb-2">
-                  <span className="text-xs font-bold">Condensación</span>
-                </div>
-              </div>
-              <div className="text-center">
-                <div className="w-24 h-24 rounded-full bg-gray-700/50 flex items-center justify-center mb-2">
-                  <span className="text-xs font-bold">Hongo Aspergillus</span>
-                </div>
-              </div>
-              <div className="text-center">
-                <div className="w-24 h-24 rounded-full bg-gray-700/50 flex items-center justify-center mb-2">
-                  <span className="text-xs font-bold">Manchas humedad y moho</span>
-                </div>
-              </div>
-            </div>
-            
-            <div className="mt-8">
-              <p className="text-sm font-semibold">Promoción válida del 7/11 al 1/12/2025</p>
-              <p className="text-xs">Condiciones en www.murprotec.es/blackweek25aniversario</p>
-            </div>
-          </div>
-
-          <div 
-            className="rounded-xl p-8 shadow-2xl"
-            style={{
-              background: 'linear-gradient(to bottom, #5b21b6 0%, #1a1a1a 100%)'
-            }}
-          >
-            <img 
-              src="https://cdn.lugc.link/7f84487f-e623-4e87-ad4a-f38398015340/-/preview/96x94/-/format/auto/"
-              alt=""
-              className="w-16 h-16 mx-auto mb-4"
-              loading="eager"
-            />
-            <h2 className="text-2xl font-bold text-white mb-6 text-center">
-              Richiedi una diagnosi gratuita
-            </h2>
-            <form onSubmit={handleSubmit} className="space-y-4 formulario">
+      <div className="max-w-7xl mx-auto px-4 py-6 md:py-8 relative z-10">
+        <div className="flex justify-center lg:justify-end">
+          <div className="w-full lg:w-1/2 max-w-md">
+            <div 
+              className="rounded-xl p-6 md:p-8 shadow-2xl"
+              style={{
+                background: 'linear-gradient(to bottom, #3d2778 0%, #000000 100%)'
+              }}
+            >
+              <img 
+                src="https://cdn.lugc.link/7f84487f-e623-4e87-ad4a-f38398015340/-/preview/96x94/-/format/auto/"
+                alt=""
+                className="w-12 h-12 md:w-16 md:h-16 mx-auto mb-3"
+                loading="eager"
+              />
+              <h2 className="text-xl md:text-2xl font-bold text-white mb-4 text-center">
+                Richiedi una diagnosi gratuita
+              </h2>
+            <form onSubmit={handleSubmit} className="space-y-3 formulario">
               <Input
                 placeholder="Nome"
                 value={formData.nome}
@@ -169,7 +141,7 @@ export const HeroSection = () => {
               <input type="hidden" name="comentarios" value="" />
               <Button 
                 type="submit" 
-                className="w-full font-bold text-lg py-6 rounded-full border-none"
+                className="w-full font-bold text-base md:text-lg py-5 md:py-6 rounded-full border-none"
                 style={{
                   background: '#fbbf24',
                   color: '#000000',
@@ -179,13 +151,13 @@ export const HeroSection = () => {
                 RICHIEDI DIAGNOSI GRATUITA
               </Button>
               
-              <div className="flex items-center justify-center gap-2 mt-4">
+              <div className="flex items-center justify-center gap-2 mt-3">
                 <img 
                   src="https://cdn.lugc.link/09c36c29-ea49-464f-9904-79083a49a573/-/preview/86x86/-/format/auto/"
                   alt=""
-                  className="w-12 h-12"
+                  className="w-10 h-10 md:w-12 md:h-12"
                 />
-                <div className="text-center text-white/80 text-sm">
+                <div className="text-center text-white/80 text-xs md:text-sm">
                   La tua casa 100% senza umidità con garanzia MURPROTEC
                 </div>
               </div>
@@ -193,9 +165,10 @@ export const HeroSection = () => {
               <img 
                 src="https://cdn.lugc.link/6533ab68-e87a-4c1f-9405-c80dc019d081/-/crop/762x271/0,89/-/preview/233x81/-/format/auto/"
                 alt="Valutazione 5 stelle"
-                className="mx-auto mt-4"
+                className="mx-auto mt-3 max-w-[200px] md:max-w-none"
               />
-            </form>
+              </form>
+            </div>
           </div>
         </div>
       </div>
