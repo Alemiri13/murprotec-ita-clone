@@ -15,7 +15,7 @@ export const Testimonials = () => {
         }}
       />
       
-      <div className="container mx-auto px-4 relative z-10">
+      <div className="max-w-7xl mx-auto px-4 relative z-10">
         <div className="text-center mb-8">
           <h2 className="text-3xl md:text-4xl font-bold text-white mb-2">
             Più di 19.000 clienti soddisfatti nel 2024
@@ -101,8 +101,9 @@ export const Testimonials = () => {
             onClick={scrollToForm}
             className="font-bold text-lg px-12 py-4 rounded-full transition-transform hover:scale-105"
             style={{
-              background: 'linear-gradient(to right, #000000 0%, #fbbf24 100%)',
-              color: '#000000'
+              background: '#fbbf24',
+              color: '#000000',
+              boxShadow: 'inset 0 2px 4px rgba(0, 0, 0, 0.2)'
             }}
           >
             RICHIEDI DIAGNOSI GRATUITA

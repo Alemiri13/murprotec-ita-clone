@@ -5,7 +5,7 @@ export const VideoTestimonials = () => {
 
   return (
     <section className="py-16 bg-muted/30">
-      <div className="container mx-auto px-4">
+      <div className="max-w-7xl mx-auto px-4">
         <h3 className="text-3xl md:text-4xl font-bold text-center mb-4">
           <span className="font-bold">I nostri clienti</span> raccontano come hanno{" "}
           <span className="font-bold">eliminato</span> l'<span className="font-bold">umidità</span> dalle loro case
@@ -64,7 +64,12 @@ export const VideoTestimonials = () => {
         <div className="text-center mt-12">
           <button 
             onClick={scrollToForm}
-            className="bg-accent text-accent-foreground hover:bg-accent/90 font-bold text-lg px-8 py-4 rounded-md"
+            className="font-bold text-lg px-12 py-4 rounded-full transition-transform hover:scale-105"
+            style={{
+              background: '#fbbf24',
+              color: '#000000',
+              boxShadow: 'inset 0 2px 4px rgba(0, 0, 0, 0.2)'
+            }}
           >
             RICHIEDI DIAGNOSI GRATUITA
           </button>
