@@ -16,14 +16,9 @@ export const Testimonials = () => {
       />
       
       <div className="max-w-7xl mx-auto px-4 relative z-10">
-        <div className="text-center mb-8">
-          <h2 className="text-3xl md:text-4xl font-bold text-white mb-2">
-            Più di 19.000 clienti soddisfatti nel 2024
-          </h2>
-          <p className="text-2xl text-white font-semibold">
-            Più di 70 anni di esperienza.
-          </p>
-        </div>
+        <h2 className="text-3xl md:text-4xl font-normal text-center mb-12 text-white">
+          I nostri clienti raccontano come hanno eliminato l'umidità dalle loro case
+        </h2>
         
         <div className="grid md:grid-cols-3 gap-8 mb-12 max-w-6xl mx-auto">
           <div className="bg-white rounded-lg p-6 shadow-2xl">
