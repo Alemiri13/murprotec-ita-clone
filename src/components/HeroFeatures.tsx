@@ -3,7 +3,7 @@ import { Check } from "lucide-react";
 export const HeroFeatures = () => {
   return (
     <section className="py-16 bg-background">
-      <div className="container mx-auto px-4">
+      <div className="max-w-7xl mx-auto px-4">
         <h2 className="text-3xl md:text-4xl font-bold text-center mb-12" style={{ color: '#1e3a5f' }}>
           Trattamenti definitivi contro l'umidità
         </h2>
@@ -12,19 +12,19 @@ export const HeroFeatures = () => {
           <div className="space-y-4">
             <div className="flex items-start gap-3">
               <div className="bg-yellow-400 rounded-full p-2 flex-shrink-0 mt-1">
-                <Check className="w-5 h-5 text-gray-900" />
+                <Check className="w-5 h-5 text-white" />
               </div>
               <p className="text-base">Fino a 30 anni di garanzia certificata</p>
             </div>
             <div className="flex items-start gap-3">
               <div className="bg-yellow-400 rounded-full p-2 flex-shrink-0 mt-1">
-                <Check className="w-5 h-5 text-gray-900" />
+                <Check className="w-5 h-5 text-white" />
               </div>
               <p className="text-base">Più di 70 anni di esperienza</p>
             </div>
             <div className="flex items-start gap-3">
               <div className="bg-yellow-400 rounded-full p-2 flex-shrink-0 mt-1">
-                <Check className="w-5 h-5 text-gray-900" />
+                <Check className="w-5 h-5 text-white" />
               </div>
               <p className="text-base">Più di 19.000 clienti soddisfatti nel 2025</p>
             </div>

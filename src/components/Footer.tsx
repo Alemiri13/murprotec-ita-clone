@@ -1,7 +1,7 @@
 export const Footer = () => {
   return (
     <footer className="bg-primary text-primary-foreground py-12">
-      <div className="container mx-auto px-4">
+      <div className="max-w-7xl mx-auto px-4">
         <div className="flex flex-col md:flex-row items-center justify-center gap-8 mb-8">
           <img 
             src="https://cdn.lugc.link/b09cef23-0b8e-449f-9d2e-e257f5b55045/-/preview/111x108/-/format/auto/"

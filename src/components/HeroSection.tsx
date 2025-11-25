@@ -51,7 +51,7 @@ export const HeroSection = () => {
         }}
       />
       
-      <div className="container mx-auto px-4 py-8 md:py-16 relative z-10">
+      <div className="max-w-7xl mx-auto px-4 py-8 md:py-16 relative z-10">
         <div className="grid lg:grid-cols-2 gap-8 items-start">
           <div className="text-white space-y-6">
             <h1 className="text-4xl md:text-5xl font-bold mb-6 leading-tight">
@@ -171,8 +171,9 @@ export const HeroSection = () => {
                 type="submit" 
                 className="w-full font-bold text-lg py-6 rounded-full border-none"
                 style={{
-                  background: 'linear-gradient(to right, #000000 0%, #fbbf24 100%)',
-                  color: '#000000'
+                  background: '#fbbf24',
+                  color: '#000000',
+                  boxShadow: 'inset 0 2px 4px rgba(0, 0, 0, 0.2)'
                 }}
               >
                 RICHIEDI DIAGNOSI GRATUITA
