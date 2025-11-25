@@ -41,9 +41,9 @@ export const HeroSection = () => {
   };
 
   return (
-    <section className="relative overflow-hidden" style={{ backgroundColor: '#4a7ba7' }}>
+    <section className="relative overflow-hidden">
       <div 
-        className="absolute inset-0 opacity-30"
+        className="absolute inset-0"
         style={{
           backgroundImage: 'url(https://cdn.lugc.link/9a18d8d8-c8d7-4cdb-b66a-33457cc2c71c/-/stretch/off/-/resize/x688/-/format/auto/)',
           backgroundSize: 'cover',
@@ -54,19 +54,11 @@ export const HeroSection = () => {
       <div className="container mx-auto px-4 py-8 md:py-16 relative z-10">
         <div className="grid lg:grid-cols-2 gap-8 items-start">
           <div className="text-white space-y-6">
-            <div className="relative">
-              <img 
-                src="https://cdn.lugc.link/668db74d-a2bb-48aa-9b53-efd9a2e64f75/-/preview/352x357/-/format/auto/"
-                alt="Promozione Black Week"
-                className="w-full max-w-md"
-              />
-              <div className="mt-4">
-                <p className="text-sm font-semibold">Promoción válida del 7/11 al 1/12/2025</p>
-                <p className="text-xs">Condiciones en www.murprotec.es/blackweek25aniversario</p>
-              </div>
-            </div>
+            <h1 className="text-4xl md:text-5xl font-bold mb-6 leading-tight">
+              Trattamenti definitivi contro l'umidità
+            </h1>
             
-            <div className="flex gap-4 items-center justify-center lg:justify-start">
+            <div className="flex gap-4 items-center justify-center lg:justify-start flex-wrap">
               <div className="text-center">
                 <div className="w-24 h-24 rounded-full bg-gray-700/50 flex items-center justify-center mb-2">
                   <span className="text-xs font-bold">Condensación</span>
@@ -83,16 +75,26 @@ export const HeroSection = () => {
                 </div>
               </div>
             </div>
+            
+            <div className="mt-8">
+              <p className="text-sm font-semibold">Promoción válida del 7/11 al 1/12/2025</p>
+              <p className="text-xs">Condiciones en www.murprotec.es/blackweek25aniversario</p>
+            </div>
           </div>
 
-          <div className="bg-formBg rounded-xl p-8 shadow-2xl">
+          <div 
+            className="rounded-xl p-8 shadow-2xl"
+            style={{
+              background: 'linear-gradient(to bottom, #5b21b6 0%, #1a1a1a 100%)'
+            }}
+          >
             <img 
               src="https://cdn.lugc.link/7f84487f-e623-4e87-ad4a-f38398015340/-/preview/96x94/-/format/auto/"
               alt=""
               className="w-16 h-16 mx-auto mb-4"
               loading="eager"
             />
-            <h2 className="text-2xl font-bold text-primary-foreground mb-6">
+            <h2 className="text-2xl font-bold text-white mb-6 text-center">
               Richiedi una diagnosi gratuita
             </h2>
             <form onSubmit={handleSubmit} className="space-y-4 formulario">
@@ -101,14 +103,14 @@ export const HeroSection = () => {
                 value={formData.nome}
                 onChange={(e) => setFormData({ ...formData, nome: e.target.value })}
                 required
-                className="bg-formInput border-none"
+                className="bg-white border-none text-gray-900"
               />
               <Input
                 placeholder="Cognome"
                 value={formData.cognome}
                 onChange={(e) => setFormData({ ...formData, cognome: e.target.value })}
                 required
-                className="bg-formInput border-none"
+                className="bg-white border-none text-gray-900"
               />
               <Input
                 type="email"
@@ -116,7 +118,7 @@ export const HeroSection = () => {
                 value={formData.email}
                 onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                 required
-                className="bg-formInput border-none"
+                className="bg-white border-none text-gray-900"
               />
               <Input
                 type="tel"
@@ -124,14 +126,14 @@ export const HeroSection = () => {
                 value={formData.telefono}
                 onChange={(e) => setFormData({ ...formData, telefono: e.target.value })}
                 required
-                className="bg-formInput border-none"
+                className="bg-white border-none text-gray-900"
               />
               <Input
                 placeholder="CAP"
                 value={formData.cap}
                 onChange={(e) => setFormData({ ...formData, cap: e.target.value })}
                 required
-                className="bg-formInput border-none"
+                className="bg-white border-none text-gray-900"
               />
               <div className="flex items-start gap-3">
                 <Checkbox
@@ -142,7 +144,7 @@ export const HeroSection = () => {
                   className="mt-1"
                   name="privacidad"
                 />
-                <label className="text-sm text-primary-foreground">
+                <label className="text-sm text-white">
                   Ho letto e accetto le{" "}
                   <a 
                     href="https://www.murprotec.es/textos-legales/" 
@@ -167,7 +169,11 @@ export const HeroSection = () => {
               <input type="hidden" name="comentarios" value="" />
               <Button 
                 type="submit" 
-                className="w-full bg-accent text-accent-foreground hover:bg-accent/90 font-bold text-lg py-6"
+                className="w-full font-bold text-lg py-6 rounded-full border-none"
+                style={{
+                  background: 'linear-gradient(to right, #000000 0%, #fbbf24 100%)',
+                  color: '#000000'
+                }}
               >
                 RICHIEDI DIAGNOSI GRATUITA
               </Button>
@@ -178,7 +184,7 @@ export const HeroSection = () => {
                   alt=""
                   className="w-12 h-12"
                 />
-                <div className="text-center text-primary-foreground/80 text-sm">
+                <div className="text-center text-white/80 text-sm">
                   La tua casa 100% senza umidità con garanzia MURPROTEC
                 </div>
               </div>
@@ -189,20 +195,6 @@ export const HeroSection = () => {
                 className="mx-auto mt-4"
               />
             </form>
-            
-            <div className="mt-6 space-y-2 text-center">
-              <img 
-                src="https://cdn.lugc.link/668db74d-a2bb-48aa-9b53-efd9a2e64f75/-/preview/352x357/-/format/auto/"
-                alt="Promozione Black Week"
-                className="mx-auto"
-              />
-              <p className="text-primary-foreground text-sm">
-                Promoción válida del 7/11 al 1/12/2025
-              </p>
-              <p className="text-primary-foreground/70 text-xs">
-                Condiciones en www.murprotec.es/blackweek25aniversario
-              </p>
-            </div>
           </div>
         </div>
       </div>
