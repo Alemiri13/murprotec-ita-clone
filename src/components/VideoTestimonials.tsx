@@ -1,0 +1,75 @@
+export const VideoTestimonials = () => {
+  const scrollToForm = () => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  };
+
+  return (
+    <section className="py-16 bg-muted/30">
+      <div className="container mx-auto px-4">
+        <h3 className="text-3xl md:text-4xl font-bold text-center mb-4">
+          <span className="font-bold">I nostri clienti</span> raccontano come hanno{" "}
+          <span className="font-bold">eliminato</span> l'<span className="font-bold">umidità</span> dalle loro case
+        </h3>
+        
+        <div className="grid md:grid-cols-3 gap-8 mt-12">
+          {/* Video 1 */}
+          <div>
+            <div className="relative w-full pb-[56.25%] bg-black rounded-lg overflow-hidden mb-4">
+              <iframe
+                className="absolute top-0 left-0 w-full h-full"
+                src="https://www.youtube.com/embed/Qa--YK5YGPI"
+                title="Video testimonianza Oliver Torres"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowFullScreen
+              />
+            </div>
+            <p className="text-center text-muted-foreground">
+              Oliver Torres, calciatore del Sevilla FC racconta la sua esperienza con l'umidità e Murprotec.
+            </p>
+          </div>
+
+          {/* Video 2 */}
+          <div>
+            <div className="relative w-full pb-[56.25%] bg-black rounded-lg overflow-hidden mb-4">
+              <iframe
+                className="absolute top-0 left-0 w-full h-full"
+                src="https://www.youtube.com/embed/Qx_U10SXOR4"
+                title="Video testimonianza Eva e Damián"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowFullScreen
+              />
+            </div>
+            <p className="text-center text-muted-foreground">
+              Murprotec pone fine all'umidità nella casa di Eva e Damián, a Minorca.
+            </p>
+          </div>
+
+          {/* Video 3 */}
+          <div>
+            <div className="relative w-full pb-[56.25%] bg-black rounded-lg overflow-hidden mb-4">
+              <iframe
+                className="absolute top-0 left-0 w-full h-full"
+                src="https://www.youtube.com/embed/DbVF42a2vX0"
+                title="Video testimonianza Vanessa Pérez"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowFullScreen
+              />
+            </div>
+            <p className="text-center text-muted-foreground">
+              Vanessa Pérez, cliente della Catalogna racconta come aumentavano le umidità in casa sua e come Murprotec ha posto fine definitivamente ai suoi problemi di umidità.
+            </p>
+          </div>
+        </div>
+
+        <div className="text-center mt-12">
+          <button 
+            onClick={scrollToForm}
+            className="bg-accent text-accent-foreground hover:bg-accent/90 font-bold text-lg px-8 py-4 rounded-md"
+          >
+            RICHIEDI DIAGNOSI GRATUITA
+          </button>
+        </div>
+      </div>
+    </section>
+  );
+};

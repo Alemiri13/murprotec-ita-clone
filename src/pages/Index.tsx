@@ -4,6 +4,7 @@ import { HeroSection } from "@/components/HeroSection";
 import { HumidityTypes } from "@/components/HumidityTypes";
 import { Benefits } from "@/components/Benefits";
 import { Testimonials } from "@/components/Testimonials";
+import { VideoTestimonials } from "@/components/VideoTestimonials";
 import { CTASection } from "@/components/CTASection";
 import { Footer } from "@/components/Footer";
 
@@ -43,6 +44,7 @@ const Index = () => {
         <HumidityTypes />
         <Benefits />
         <Testimonials />
+        <VideoTestimonials />
         <CTASection />
       </main>
       <Footer />
