@@ -1,38 +1,51 @@
 import { useEffect } from "react";
-import { MurprotecHeader } from "@/components/murprotec/MurprotecHeader";
-import { MurprotecHero } from "@/components/murprotec/MurprotecHero";
+import { Header } from "@/components/Header";
+import { HeroSection } from "@/components/HeroSection";
+import { HumidityTypes } from "@/components/HumidityTypes";
+import { Benefits } from "@/components/Benefits";
+import { Testimonials } from "@/components/Testimonials";
+import { CTASection } from "@/components/CTASection";
+import { Footer } from "@/components/Footer";
 
 const Index = () => {
   useEffect(() => {
-    // Carica gli script di tracking
-    const trackingScript = document.createElement('script');
-    trackingScript.src = '/scripts/tracking.js';
-    trackingScript.async = true;
-    document.body.appendChild(trackingScript);
+    // Carica script di tracking
+    const scripts = [
+      '/scripts/tracking.js',
+      '/scripts/enhanced-conversions.js',
+      '/scripts/virtual-pageview.js'
+    ];
 
-    const enhancedScript = document.createElement('script');
-    enhancedScript.src = '/scripts/enhanced-conversions.js';
-    enhancedScript.async = true;
-    document.body.appendChild(trackingScript);
+    const loadedScripts: HTMLScriptElement[] = [];
 
-    const virtualScript = document.createElement('script');
-    virtualScript.src = '/scripts/virtual-pageview.js';
-    virtualScript.async = true;
-    document.body.appendChild(virtualScript);
+    scripts.forEach(src => {
+      const script = document.createElement('script');
+      script.src = src;
+      script.async = true;
+      document.body.appendChild(script);
+      loadedScripts.push(script);
+    });
 
     return () => {
-      document.body.removeChild(trackingScript);
-      document.body.removeChild(enhancedScript);
-      document.body.removeChild(virtualScript);
+      loadedScripts.forEach(script => {
+        if (document.body.contains(script)) {
+          document.body.removeChild(script);
+        }
+      });
     };
   }, []);
 
   return (
     <div className="min-h-screen">
-      <MurprotecHeader />
+      <Header />
       <main>
-        <MurprotecHero />
+        <HeroSection />
+        <HumidityTypes />
+        <Benefits />
+        <Testimonials />
+        <CTASection />
       </main>
+      <Footer />
     </div>
   );
 };
