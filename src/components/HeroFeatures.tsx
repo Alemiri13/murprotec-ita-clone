@@ -4,43 +4,49 @@ export const HeroFeatures = () => {
   return (
     <section className="py-16 bg-background">
       <div className="container mx-auto px-4">
-        <div className="flex flex-col md:flex-row items-center justify-center gap-12 mb-12">
-          <div className="space-y-6">
-            <div className="flex items-center gap-3">
-              <div className="bg-accent rounded-full p-2 flex-shrink-0">
-                <Check className="w-6 h-6 text-accent-foreground" />
+        <h2 className="text-3xl md:text-4xl font-bold text-center mb-12" style={{ color: '#1e3a5f' }}>
+          Trattamenti definitivi contro l'umidità
+        </h2>
+        
+        <div className="grid md:grid-cols-3 gap-8 items-start max-w-6xl mx-auto">
+          <div className="space-y-4">
+            <div className="flex items-start gap-3">
+              <div className="bg-yellow-400 rounded-full p-2 flex-shrink-0 mt-1">
+                <Check className="w-5 h-5 text-gray-900" />
               </div>
-              <p className="text-lg">Fino a 30 anni di garanzia certificata</p>
+              <p className="text-base">Fino a 30 anni di garanzia certificata</p>
             </div>
-            <div className="flex items-center gap-3">
-              <div className="bg-accent rounded-full p-2 flex-shrink-0">
-                <Check className="w-6 h-6 text-accent-foreground" />
+            <div className="flex items-start gap-3">
+              <div className="bg-yellow-400 rounded-full p-2 flex-shrink-0 mt-1">
+                <Check className="w-5 h-5 text-gray-900" />
               </div>
-              <p className="text-lg">Più di 70 anni di esperienza</p>
+              <p className="text-base">Più di 70 anni di esperienza</p>
             </div>
-            <div className="flex items-center gap-3">
-              <div className="bg-accent rounded-full p-2 flex-shrink-0">
-                <Check className="w-6 h-6 text-accent-foreground" />
+            <div className="flex items-start gap-3">
+              <div className="bg-yellow-400 rounded-full p-2 flex-shrink-0 mt-1">
+                <Check className="w-5 h-5 text-gray-900" />
               </div>
-              <p className="text-lg">Più di 19.000 clienti soddisfatti nel 2025</p>
+              <p className="text-base">Più di 19.000 clienti soddisfatti nel 2025</p>
             </div>
           </div>
 
-          <img 
-            src="https://cdn.lugc.link/b09cef23-0b8e-449f-9d2e-e257f5b55045/-/preview/181x176/-/format/auto/"
-            alt="70 anni di esperienza"
-            width="181"
-            height="176"
-            className="flex-shrink-0"
-          />
-        </div>
+          <div className="flex justify-center">
+            <img 
+              src="https://cdn.lugc.link/b09cef23-0b8e-449f-9d2e-e257f5b55045/-/preview/181x176/-/format/auto/"
+              alt="70 anni di esperienza"
+              width="181"
+              height="176"
+              className="flex-shrink-0"
+            />
+          </div>
 
-        <div className="max-w-4xl mx-auto bg-muted/30 rounded-lg p-8 text-center">
-          <p className="text-lg italic">
-            "Con un trattamento di MURPROTEC, in soli 3-4 giorni in media, non soffrirai più 
-            di umidità e avrai una garanzia certificata per iscritto fino a 30 anni dalla 
-            compagnia leader del mercato."
-          </p>
+          <div className="flex items-center">
+            <p className="text-base italic font-semibold">
+              "Con un trattamento di MURPROTEC, in soli 3-4 giorni in media, non soffrirai più 
+              di umidità e avrai una garanzia certificata per iscritto fino a 30 anni dalla 
+              compagnia leader del mercato."
+            </p>
+          </div>
         </div>
       </div>
     </section>
