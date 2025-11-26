@@ -35,15 +35,6 @@ export const HumidityTypes = () => {
         "Distacco di pittura e rivestimenti.",
         "Fondamenta e muri indeboliti strutturalmente."
       ]
-    },
-    {
-      title: "Qualità dell'Aria",
-      quote: "Non lasciare che l'umidità influisca sulla salute dei tuoi cari",
-      image: "https://cdn.lugc.link/831931a7-caf9-4964-ba08-4e4c0a12ce9f/-/preview/219x360/-/format/auto/",
-      points: [
-        "La qualità dell'aria non contaminata è un fattore importante per la salute e il benessere.",
-        "La contaminazione da Gas Radon di case e locali presenta un rischio per la salute."
-      ]
     }
   ];
 
@@ -54,7 +45,7 @@ export const HumidityTypes = () => {
           Tipologie di umidità
         </h2>
         
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
           {humidityTypes.map((type, index) => (
             <div key={index} className="flex flex-col">
               {/* Image with overlay quote box */}
@@ -64,7 +55,7 @@ export const HumidityTypes = () => {
                   alt={type.title}
                   className="w-full h-full object-cover rounded-lg"
                 />
-                <div className="absolute top-4 left-4 right-4 bg-white border-4 border-yellow-400 p-4 shadow-lg">
+                <div className={`absolute ${index === 1 ? 'bottom-4' : 'top-4'} left-4 right-4 bg-white border-4 border-yellow-400 p-4 shadow-lg`}>
                   <div className="flex items-start gap-2">
                     <span className="text-yellow-400 text-3xl font-bold leading-none">"</span>
                     <p className="text-sm font-bold flex-1">
