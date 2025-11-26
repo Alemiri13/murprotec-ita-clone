@@ -4,6 +4,7 @@ import { Input } from "@/components/ui/input";
 import { Checkbox } from "@/components/ui/checkbox";
 import { useToast } from "@/hooks/use-toast";
 import { Check } from "lucide-react";
+import heroBackground from "@/assets/hero-background.jpg";
 
 export const HeroSection = () => {
   const { toast } = useToast();
@@ -45,7 +46,7 @@ export const HeroSection = () => {
       <div 
         className="absolute inset-0"
         style={{
-          backgroundImage: 'url(https://cdn.lugc.link/9a18d8d8-c8d7-4cdb-b66a-33457cc2c71c/-/stretch/off/-/resize/x688/-/format/auto/)',
+          backgroundImage: `url(${heroBackground})`,
           backgroundSize: 'cover',
           backgroundPosition: 'center',
         }}
@@ -53,7 +54,7 @@ export const HeroSection = () => {
       
       <div className="max-w-7xl mx-auto px-4 py-6 md:py-8 relative z-10">
         <div className="flex justify-center lg:justify-end">
-          <div className="w-full lg:w-1/2 max-w-md">
+          <div className="w-full lg:w-1/2 max-w-md animate-slide-in-bottom">
             <div 
               className="rounded-xl p-6 md:p-8 shadow-2xl"
               style={{

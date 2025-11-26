@@ -58,7 +58,7 @@ export const HumidityTypes = () => {
                 <div className={`absolute ${index === 1 ? 'bottom-4' : 'top-4'} left-4 right-4 bg-white border-4 border-yellow-400 p-4 shadow-lg`}>
                   <div className="flex items-start gap-2">
                     <span className="text-yellow-400 text-3xl font-bold leading-none">"</span>
-                    <p className="text-sm font-bold flex-1">
+                    <p className="text-base font-bold flex-1">
                       {type.quote}
                     </p>
                     <span className="text-yellow-400 text-3xl font-bold leading-none self-end">"</span>
