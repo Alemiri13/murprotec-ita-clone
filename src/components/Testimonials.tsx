@@ -1,3 +1,7 @@
+import monicaMicci from "@/assets/monica_micci.png";
+import mauroTognin from "@/assets/mauro_tognin.png";
+import lauraManaresi from "@/assets/laura_manaresi.png";
+
 export const Testimonials = () => {
   const scrollToForm = () => {
     window.scrollTo({ top: 0, behavior: "smooth" });
@@ -29,11 +33,11 @@ export const Testimonials = () => {
           <div className="bg-white rounded-lg p-6 shadow-2xl">
             <div className="flex flex-col items-center mb-4">
               <img 
-                src="https://cdn.lugc.link/1fe0427f-b83f-4d93-87c0-f81ccf1f57b8/-/preview/120x120/-/format/auto/"
-                alt="María Ramirez"
+                src={monicaMicci}
+                alt="Monica Micci"
                 className="w-24 h-24 rounded-full mb-3"
               />
-              <h3 className="font-bold text-lg">María Ramirez</h3>
+              <h3 className="font-bold text-lg">Monica Micci</h3>
               <p className="text-sm text-gray-600 mb-2">Opinione di Google</p>
               <img 
                 src="https://cdn.lugc.link/58a5e579-4b3f-4bde-ab21-a6ed8cc965a8/-/preview/136x44/-/format/auto/"
@@ -41,22 +45,19 @@ export const Testimonials = () => {
                 className="h-8 mb-4"
               />
             </div>
-            <p className="text-sm italic mb-4 text-gray-700">
-              Avevo problemi di umidità per condensazione con macchie nere sulle pareti (muffe) e me l'hanno risolto definitivamente con un sistema di ventilazione forzata chiamato CTA e con garanzia a vita.
-            </p>
             <p className="text-sm italic text-gray-700">
-              Le muffe sono scomparse e non sono più ricomparse.
+              Personale gentile, professionale, molto preparato. Dal commerciale, al tecnico, agli operai. È stato molto piacevole aver conosciuto questa azienda. Non vediamo l'ora di vedere i risultati tanto attesi dopo l'installazione della CTA. come ci hanno detto.
             </p>
           </div>
 
           <div className="bg-white rounded-lg p-6 shadow-2xl">
             <div className="flex flex-col items-center mb-4">
               <img 
-                src="https://cdn.lugc.link/24e4e2be-2bfa-4545-b565-aad1f7c62d47/-/preview/120x120/-/format/auto/"
-                alt="Angela Mc Grath"
+                src={mauroTognin}
+                alt="Mauro Tognin"
                 className="w-24 h-24 rounded-full mb-3"
               />
-              <h3 className="font-bold text-lg">Angela Mc Grath</h3>
+              <h3 className="font-bold text-lg">Mauro Tognin</h3>
               <p className="text-sm text-gray-600 mb-2">Opinione di Google</p>
               <img 
                 src="https://cdn.lugc.link/58a5e579-4b3f-4bde-ab21-a6ed8cc965a8/-/preview/136x44/-/format/auto/"
@@ -64,25 +65,19 @@ export const Testimonials = () => {
                 className="h-8 mb-4"
               />
             </div>
-            <p className="text-sm italic mb-4 text-gray-700">
-              Ho contrattato i servizi di questa azienda per combattere le umidità della mia casa al mare e posso solo dire che hanno fatto un lavoro eccezionale, sono molto soddisfatta dei risultati.
-            </p>
-            <p className="text-sm italic mb-4 text-gray-700">
-              Mi sono messa in contatto con loro su raccomandazione di un amico e l'attenzione è stata molto professionale, finalmente posso andare in vacanza senza preoccuparmi dell'umidità in casa.
-            </p>
             <p className="text-sm italic text-gray-700">
-              Il tecnico molto gentile e disponibile a spiegare tutto.
+              Ho acquistato un'abitazione d ristrutturare, durante la fase di lavorazione, già terminato l'impianto radiante ed il massetto, ci siamo accorti di un'importante problema di risalita da alcuni muri interni ed esterni. Dopo aver sentito diversi professionisti ho contattato Murprotect, l'unica azienda che offriva garanzie reali tra quelle da me contattate. Hanno eseguito il sopralluogo in brevissimo tempo, Daniel che ha analizzato il problema in loco è stato professionale e chiaro. L'intervento e stato realizzato in tempi rapidi con grande professionalità! Grazie.
             </p>
           </div>
 
           <div className="bg-white rounded-lg p-6 shadow-2xl">
             <div className="flex flex-col items-center mb-4">
               <img 
-                src="https://cdn.lugc.link/53a3eac7-7ed6-433d-ae94-26354a85f39b/-/preview/120x120/-/format/auto/"
-                alt="Laura Pérez"
+                src={lauraManaresi}
+                alt="Laura Manaresi"
                 className="w-24 h-24 rounded-full mb-3"
               />
-              <h3 className="font-bold text-lg">Laura Pérez</h3>
+              <h3 className="font-bold text-lg">Laura Manaresi</h3>
               <p className="text-sm text-gray-600 mb-2">Opinione di Google</p>
               <img 
                 src="https://cdn.lugc.link/58a5e579-4b3f-4bde-ab21-a6ed8cc965a8/-/preview/136x44/-/format/auto/"
@@ -91,7 +86,7 @@ export const Testimonials = () => {
               />
             </div>
             <p className="text-sm italic text-gray-700">
-              Avevo problemi di umidità per condensazione con macchie nere sulle pareti (muffe) e me l'hanno risolto definitivamente con un sistema di ventilazione forzata chiamato CTA e con garanzia a vita. Le muffe sono scomparse e non sono più ricomparse.
+              Esperienza totalmente positiva. Molto accurato il sopralluogo iniziale, chiare le spiegazioni riguardo all'origine dei due diversi problemi della muffa e dell'umidità di risalita. La qualità e l'odore dell'aria, una volta installato il sistema di filtri, sono cambiate immediatamente. Molto seri.
             </p>
           </div>
         </div>
