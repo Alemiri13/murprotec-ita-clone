@@ -45,23 +45,23 @@ export const HumidityTypes = () => {
           Tipologie di umidità
         </h2>
         
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12 justify-items-center">
           {humidityTypes.map((type, index) => (
-            <div key={index} className="flex flex-col">
+            <div key={index} className="flex flex-col max-w-[280px]">
               {/* Image with overlay quote box */}
-              <div className="relative mb-6 h-80">
+              <div className="relative mb-6 h-[420px]">
                 <img 
                   src={type.image}
                   alt={type.title}
                   className="w-full h-full object-cover rounded-lg"
                 />
-                <div className={`absolute ${index === 1 ? 'bottom-4' : 'top-4'} left-4 right-4 bg-white border-4 border-yellow-400 p-4 shadow-lg`}>
-                  <div className="flex items-start gap-2">
-                    <span className="text-yellow-400 text-3xl font-bold leading-none">"</span>
-                    <p className="text-base font-bold flex-1">
+                <div className={`absolute ${index === 1 ? 'bottom-4' : 'top-4'} left-3 right-3 bg-white border-4 border-yellow-400 p-3 shadow-lg`}>
+                  <div className="flex items-start gap-1.5">
+                    <span className="text-yellow-400 text-2xl font-bold leading-none">"</span>
+                    <p className="text-lg font-bold flex-1 leading-tight">
                       {type.quote}
                     </p>
-                    <span className="text-yellow-400 text-3xl font-bold leading-none self-end">"</span>
+                    <span className="text-yellow-400 text-2xl font-bold leading-none self-end">"</span>
                   </div>
                 </div>
               </div>
