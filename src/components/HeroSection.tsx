@@ -7,7 +7,7 @@ import { Check } from "lucide-react";
 import heroBackground from "@/assets/hero-background.jpg";
 import garanzia30Anni from "@/assets/30-anni-garanzia.png";
 import dal1954 from "@/assets/dal-1954-new.png";
-import promoBanner from "@/assets/promo-banner.png";
+import promoBanner from "@/assets/murpromo.png";
 
 export const HeroSection = () => {
   const { toast } = useToast();
