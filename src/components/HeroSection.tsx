@@ -152,23 +152,6 @@ export const HeroSection = () => {
               >
                 RICHIEDI DIAGNOSI GRATUITA
               </Button>
-              
-              <div className="flex items-center justify-center gap-2 mt-3">
-                <img 
-                  src="https://cdn.lugc.link/09c36c29-ea49-464f-9904-79083a49a573/-/preview/86x86/-/format/auto/"
-                  alt=""
-                  className="w-10 h-10 md:w-12 md:h-12"
-                />
-                <div className="text-center text-white/80 text-xs md:text-sm">
-                  La tua casa 100% senza umidità con garanzia MURPROTEC
-                </div>
-              </div>
-              
-              <img 
-                src="https://cdn.lugc.link/6533ab68-e87a-4c1f-9405-c80dc019d081/-/crop/762x271/0,89/-/preview/233x81/-/format/auto/"
-                alt="Valutazione 5 stelle"
-                className="mx-auto mt-3 max-w-[200px] md:max-w-none"
-              />
               </form>
             </div>
           </div>
