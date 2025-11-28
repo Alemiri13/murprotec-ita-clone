@@ -4,15 +4,15 @@ export const VideoTestimonials = () => {
   };
 
   return (
-    <section className="py-16 bg-muted/30">
+    <section className="py-20 bg-muted/30">
       <div className="max-w-7xl mx-auto px-4">
-        <h3 className="text-2xl md:text-3xl font-bold text-center mb-4 text-titleYellow">
+        <h3 className="text-xl md:text-2xl font-bold text-center mb-12 text-titleYellow uppercase tracking-wide leading-tight animate-fade-in">
           I nostri Clienti raccontano come hanno Eliminato l'Umidità dalle loro case
         </h3>
         
         <div className="grid md:grid-cols-3 gap-8 mt-12">
           {/* Video 1 */}
-          <div>
+          <div className="animate-slide-in-up">
             <div className="relative w-full pb-[56.25%] bg-black rounded-lg overflow-hidden mb-4">
               <iframe
                 className="absolute top-0 left-0 w-full h-full"
@@ -28,7 +28,7 @@ export const VideoTestimonials = () => {
           </div>
 
           {/* Video 2 */}
-          <div>
+          <div className="animate-slide-in-up" style={{ animationDelay: '0.1s' }}>
             <div className="relative w-full pb-[56.25%] bg-black rounded-lg overflow-hidden mb-4">
               <iframe
                 className="absolute top-0 left-0 w-full h-full"
@@ -44,7 +44,7 @@ export const VideoTestimonials = () => {
           </div>
 
           {/* Video 3 */}
-          <div>
+          <div className="animate-slide-in-up" style={{ animationDelay: '0.2s' }}>
             <div className="relative w-full pb-[56.25%] bg-black rounded-lg overflow-hidden mb-4">
               <iframe
                 className="absolute top-0 left-0 w-full h-full"

@@ -9,7 +9,7 @@ export const Testimonials = () => {
   };
 
   return (
-    <section className="relative py-24 overflow-hidden">
+    <section className="relative py-28 overflow-hidden">
       <div 
         className="absolute inset-0 z-0"
         style={{
@@ -21,17 +21,17 @@ export const Testimonials = () => {
       />
       
       <div className="max-w-7xl mx-auto px-4 relative z-10">
-        <div className="text-center mb-12">
-          <p className="text-2xl md:text-3xl font-bold text-white mb-2">
+        <div className="text-center mb-16 animate-fade-in">
+          <p className="text-xl md:text-2xl lg:text-3xl font-bold text-white mb-4 uppercase tracking-wide leading-tight">
             Oltre 19.000 clienti soddisfatti nel 2024
           </p>
-          <p className="text-xl md:text-2xl font-semibold text-white/90">
+          <p className="text-lg md:text-xl font-semibold text-white/80 uppercase tracking-wide">
             Oltre 70 anni di esperienza
           </p>
         </div>
         
         <div className="grid md:grid-cols-3 gap-8 mb-12 max-w-6xl mx-auto">
-          <div className="bg-white rounded-lg p-6 shadow-2xl">
+          <div className="bg-white rounded-lg p-6 shadow-2xl animate-slide-in-up">
             <div className="flex flex-col items-center mb-4">
               <img 
                 src={monicaMicci}
@@ -51,7 +51,7 @@ export const Testimonials = () => {
             </p>
           </div>
 
-          <div className="bg-white rounded-lg p-6 shadow-2xl">
+          <div className="bg-white rounded-lg p-6 shadow-2xl animate-slide-in-up" style={{ animationDelay: '0.1s' }}>
             <div className="flex flex-col items-center mb-4">
               <img 
                 src={mauroTognin}
@@ -71,7 +71,7 @@ export const Testimonials = () => {
             </p>
           </div>
 
-          <div className="bg-white rounded-lg p-6 shadow-2xl">
+          <div className="bg-white rounded-lg p-6 shadow-2xl animate-slide-in-up" style={{ animationDelay: '0.2s' }}>
             <div className="flex flex-col items-center mb-4">
               <img 
                 src={lauraManaresi}

@@ -53,15 +53,15 @@ export const HumidityTypes = () => {
   ];
 
   return (
-    <section className="py-16 bg-background">
+    <section className="py-20 pb-6 bg-background">
       <div className="max-w-7xl mx-auto px-4">
-        <h2 className="text-3xl md:text-4xl font-bold text-center mb-12 text-titleYellow">
+        <h2 className="text-2xl md:text-3xl font-bold text-center mb-16 text-titleYellow uppercase tracking-wide leading-tight animate-fade-in">
           Tipologie di umidità
         </h2>
         
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12 justify-items-center">
           {humidityTypes.map((type, index) => (
-            <div key={index} className="flex flex-col max-w-[280px]">
+            <div key={index} className="flex flex-col max-w-[280px] animate-scale-in" style={{ animationDelay: `${index * 0.1}s` }}>
               {/* Image with overlay quote box */}
               <div className="relative mb-6 h-[420px]">
                 <img 
@@ -82,7 +82,7 @@ export const HumidityTypes = () => {
               
               {/* Title and points */}
               <div>
-                <h3 className="text-xl font-bold mb-4">{type.title}</h3>
+                <h3 className="text-2xl font-bold mb-6 text-titleYellow uppercase tracking-wide">{type.title}</h3>
                 <div className="space-y-2">
                   {type.points.map((point, i) => (
                     <div key={i} className="flex items-start gap-2">
