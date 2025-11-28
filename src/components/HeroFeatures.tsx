@@ -10,11 +10,14 @@ export const HeroFeatures = () => {
         
         <div className="grid md:grid-cols-3 gap-8 items-start max-w-6xl mx-auto">
           <div className="space-y-4">
-            <div className="flex items-start gap-3">
-              <div className="bg-accent rounded-full p-2 flex-shrink-0 mt-1">
-                <Check className="w-5 h-5 text-accent-foreground" />
+            <div>
+              <div className="flex items-start gap-3 mb-1">
+                <div className="bg-accent rounded-full p-2 flex-shrink-0 mt-1">
+                  <Check className="w-5 h-5 text-accent-foreground" />
+                </div>
+                <p className="text-base">Fino a 30 anni di garanzia certificata*</p>
               </div>
-              <p className="text-base">Fino a 30 anni di garanzia certificata*</p>
+              <p className="text-xs text-muted-foreground ml-12">*Per gli interventi contro la risalita capillare</p>
             </div>
             <div className="flex items-start gap-3">
               <div className="bg-accent rounded-full p-2 flex-shrink-0 mt-1">
@@ -45,10 +48,6 @@ export const HeroFeatures = () => {
               Grazie all'esperienza del personale e all'utilizzo di tecniche di diagnostica all'avanguardia, siamo in grado di risalire velocemente alla causa e proporti la soluzione più adeguata, in base alla gravità del danno e alla tipologia dell'immobile.
             </p>
           </div>
-        </div>
-        
-        <div className="text-center mt-8 text-sm text-muted-foreground">
-          <p>*Per gli interventi contro la risalita capillare</p>
         </div>
       </div>
     </section>
