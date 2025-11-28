@@ -14,7 +14,7 @@ export default {
     },
     extend: {
       fontFamily: {
-        'titillium': ['Titillium Web', 'sans-serif'],
+        'sans': ['Open Sans', 'sans-serif'],
       },
       colors: {
         border: "hsl(var(--border))",

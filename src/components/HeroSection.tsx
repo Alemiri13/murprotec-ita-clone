@@ -6,6 +6,7 @@ import { useToast } from "@/hooks/use-toast";
 import { Check } from "lucide-react";
 import heroBackground from "@/assets/hero-background.jpg";
 import garanzia30Anni from "@/assets/30-anni-garanzia.png";
+import dal1954 from "@/assets/dal-1954.png";
 
 export const HeroSection = () => {
   const { toast } = useToast();
@@ -57,10 +58,7 @@ export const HeroSection = () => {
         <div className="flex justify-center lg:justify-end">
           <div className="w-full lg:w-1/2 max-w-md animate-slide-in-bottom">
             <div 
-              className="rounded-xl p-6 md:p-8 shadow-2xl"
-              style={{
-                background: 'linear-gradient(to bottom, #3d2778 0%, #000000 100%)'
-              }}
+              className="rounded-xl p-6 md:p-8 shadow-2xl bg-primary"
             >
               <img 
                 src={garanzia30Anni}
@@ -69,22 +67,25 @@ export const HeroSection = () => {
                 loading="eager"
               />
               <h2 className="text-xl md:text-2xl font-bold text-white mb-4 text-center">
-                Richiedi una diagnosi gratuita
+                Richiedi una diagnosi gratuita*
               </h2>
+              <p className="text-xs text-white/80 text-center mb-4">
+                *Per gli interventi contro la risalita capillare
+              </p>
             <form onSubmit={handleSubmit} className="space-y-3 formulario">
               <Input
                 placeholder="Nome"
                 value={formData.nome}
                 onChange={(e) => setFormData({ ...formData, nome: e.target.value })}
                 required
-                className="bg-white border-none text-gray-900"
+                className="bg-white border-none text-foreground"
               />
               <Input
                 placeholder="Cognome"
                 value={formData.cognome}
                 onChange={(e) => setFormData({ ...formData, cognome: e.target.value })}
                 required
-                className="bg-white border-none text-gray-900"
+                className="bg-white border-none text-foreground"
               />
               <Input
                 type="email"
@@ -92,7 +93,7 @@ export const HeroSection = () => {
                 value={formData.email}
                 onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                 required
-                className="bg-white border-none text-gray-900"
+                className="bg-white border-none text-foreground"
               />
               <Input
                 type="tel"
@@ -100,14 +101,14 @@ export const HeroSection = () => {
                 value={formData.telefono}
                 onChange={(e) => setFormData({ ...formData, telefono: e.target.value })}
                 required
-                className="bg-white border-none text-gray-900"
+                className="bg-white border-none text-foreground"
               />
               <Input
                 placeholder="CAP"
                 value={formData.cap}
                 onChange={(e) => setFormData({ ...formData, cap: e.target.value })}
                 required
-                className="bg-white border-none text-gray-900"
+                className="bg-white border-none text-foreground"
               />
               <div className="flex items-start gap-3">
                 <Checkbox
@@ -143,15 +144,19 @@ export const HeroSection = () => {
               <input type="hidden" name="comentarios" value="" />
               <Button 
                 type="submit" 
-                className="w-full font-bold text-base md:text-lg py-5 md:py-6 rounded-full border-none"
-                style={{
-                  background: '#fbbf24',
-                  color: '#000000',
-                  boxShadow: 'inset 0 2px 4px rgba(0, 0, 0, 0.2)'
-                }}
+                className="w-full font-bold text-base md:text-lg py-5 md:py-6 rounded-full border-none bg-accent text-accent-foreground hover:bg-accent/90"
               >
                 RICHIEDI DIAGNOSI GRATUITA
               </Button>
+              
+              <div className="flex justify-center mt-4">
+                <img 
+                  src={dal1954}
+                  alt="Dal 1954"
+                  className="w-32 h-32 md:w-40 md:h-40"
+                  loading="lazy"
+                />
+              </div>
               </form>
             </div>
           </div>

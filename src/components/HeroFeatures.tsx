@@ -4,27 +4,27 @@ export const HeroFeatures = () => {
   return (
     <section className="py-16 bg-background">
       <div className="max-w-7xl mx-auto px-4">
-        <h2 className="text-3xl md:text-4xl font-bold text-center mb-12" style={{ color: '#1e3a5f' }}>
+        <h2 className="text-3xl md:text-4xl font-bold text-center mb-12 text-primary">
           Trattamenti definitivi contro l'umidità
         </h2>
         
         <div className="grid md:grid-cols-3 gap-8 items-start max-w-6xl mx-auto">
           <div className="space-y-4">
             <div className="flex items-start gap-3">
-              <div className="bg-yellow-400 rounded-full p-2 flex-shrink-0 mt-1">
-                <Check className="w-5 h-5 text-white" />
+              <div className="bg-accent rounded-full p-2 flex-shrink-0 mt-1">
+                <Check className="w-5 h-5 text-accent-foreground" />
               </div>
-              <p className="text-base">Fino a 30 anni di garanzia certificata</p>
+              <p className="text-base">Fino a 30 anni di garanzia certificata*</p>
             </div>
             <div className="flex items-start gap-3">
-              <div className="bg-yellow-400 rounded-full p-2 flex-shrink-0 mt-1">
-                <Check className="w-5 h-5 text-white" />
+              <div className="bg-accent rounded-full p-2 flex-shrink-0 mt-1">
+                <Check className="w-5 h-5 text-accent-foreground" />
               </div>
               <p className="text-base">Più di 70 anni di esperienza</p>
             </div>
             <div className="flex items-start gap-3">
-              <div className="bg-yellow-400 rounded-full p-2 flex-shrink-0 mt-1">
-                <Check className="w-5 h-5 text-white" />
+              <div className="bg-accent rounded-full p-2 flex-shrink-0 mt-1">
+                <Check className="w-5 h-5 text-accent-foreground" />
               </div>
               <p className="text-base">Più di 19.000 clienti soddisfatti nel 2025</p>
             </div>
@@ -41,12 +41,14 @@ export const HeroFeatures = () => {
           </div>
 
           <div className="flex items-center">
-            <p className="text-base italic font-semibold">
-              "Con un trattamento di MURPROTEC, in soli 3-4 giorni in media, non soffrirai più 
-              di umidità e avrai una garanzia certificata per iscritto fino a 30 anni dalla 
-              compagnia leader del mercato."
+            <p className="text-base font-bold">
+              Grazie all'esperienza del personale e all'utilizzo di tecniche di diagnostica all'avanguardia, siamo in grado di risalire velocemente alla causa e proporti la soluzione più adeguata, in base alla gravità del danno e alla tipologia dell'immobile.
             </p>
           </div>
+        </div>
+        
+        <div className="text-center mt-8 text-sm text-muted-foreground">
+          <p>*Per gli interventi contro la risalita capillare</p>
         </div>
       </div>
     </section>
