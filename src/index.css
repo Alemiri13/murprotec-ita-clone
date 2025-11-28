@@ -1,9 +1,4 @@
-@import url('https://styles.assets-landingi.com/assets/css/170325-landend-base.css');
-@import url('https://fonts.googleapis.com/css?family=Titillium+Web:300,300italic,400,400italic,700,700italic&subset=latin,latin-ext&display=swap');
-@import url('https://fonts.googleapis.com/css?family=Roboto:300,300italic,400,400italic,700,700italic&subset=latin,latin-ext&display=swap');
-@import url('https://fonts.googleapis.com/css?family=Open+Sans:300,300italic,400,400italic,700,700italic&subset=latin,latin-ext&display=swap');
-@import url('https://fonts.googleapis.com/css?family=Signika:300,400,700&subset=latin,latin-ext&display=swap');
-@import url('https://fonts.googleapis.com/css?family=Lato:300,300i,400,400i,700,700i&subset=latin,latin-ext&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap');
 
 @tailwind base;
 @tailwind components;
@@ -61,25 +56,25 @@
 @layer base {
   :root {
     --background: 0 0% 100%;
-    --foreground: 222.2 84% 4.9%;
+    --foreground: 235 42% 26%;
     --card: 0 0% 100%;
-    --card-foreground: 222.2 84% 4.9%;
+    --card-foreground: 235 42% 26%;
     --popover: 0 0% 100%;
-    --popover-foreground: 222.2 84% 4.9%;
-    --primary: 217 91% 35%;
+    --popover-foreground: 235 42% 26%;
+    --primary: 235 42% 26%;
     --primary-foreground: 0 0% 100%;
-    --secondary: 210 40% 96.1%;
-    --secondary-foreground: 222.2 47.4% 11.2%;
+    --secondary: 212 58% 45%;
+    --secondary-foreground: 0 0% 100%;
     --muted: 210 40% 96.1%;
     --muted-foreground: 215.4 16.3% 46.9%;
-    --accent: 45 93% 58%;
-    --accent-foreground: 222.2 47.4% 11.2%;
+    --accent: 50 95% 51%;
+    --accent-foreground: 235 42% 26%;
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 210 40% 98%;
     --border: 214.3 31.8% 91.4%;
     --input: 214.3 31.8% 91.4%;
-    --ring: 222.2 84% 4.9%;
-    --form-bg: 263 70% 20%;
+    --ring: 235 42% 26%;
+    --form-bg: 235 42% 26%;
     --form-input: 0 0% 100%;
     --radius: 0.5rem;
     --sidebar-background: 0 0% 98%;
