@@ -1,9 +1,11 @@
+import logo from "@/assets/murprotec-logo.png";
+
 export const Header = () => {
   return (
     <header className="bg-background border-b border-border py-4">
       <div className="container mx-auto px-4 flex justify-between items-center">
         <img 
-          src="https://cdn.lugc.link/9ee2bb56-df6f-421a-9d0c-ff4ade6acf8e/-/preview/160x44/-/format/auto/"
+          src={logo}
           alt="MURPROTEC"
           width="160"
           height="44"
