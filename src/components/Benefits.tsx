@@ -2,7 +2,7 @@ export const Benefits = () => {
   return (
     <section className="py-16 bg-background">
       <div className="max-w-7xl mx-auto px-4">
-        <h2 className="text-3xl md:text-4xl font-bold text-center mb-12">
+        <h2 className="text-3xl md:text-4xl font-bold text-center mb-12 text-titleYellow">
           Interveniamo per <span className="font-bold">eliminare</span> in modo{" "}
           <span className="font-bold">definitivo e garantito</span> tutti i tipi di{" "}
           <span className="font-bold">umidità</span>

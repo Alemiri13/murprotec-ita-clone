@@ -14,7 +14,10 @@ export const Header = () => {
         />
         <div className="text-right">
           <div className="text-sm text-muted-foreground">Chiamaci gratis al</div>
-          <a href="tel:+34900525256" className="text-2xl font-bold text-primary hover:text-primary/80 transition-colors">
+          <a 
+            href="tel:+34900525256" 
+            className="text-2xl font-bold transition-colors bg-gradient-to-r from-primary-gradient-start to-primary-gradient-end bg-clip-text text-transparent hover:opacity-80"
+          >
             900 525 256
           </a>
         </div>

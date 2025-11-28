@@ -25,6 +25,10 @@ export default {
         primary: {
           DEFAULT: "hsl(var(--primary))",
           foreground: "hsl(var(--primary-foreground))",
+          gradient: {
+            start: "hsl(var(--primary-gradient-start))",
+            end: "hsl(var(--primary-gradient-end))",
+          },
         },
         secondary: {
           DEFAULT: "hsl(var(--secondary))",
@@ -50,6 +54,7 @@ export default {
           DEFAULT: "hsl(var(--card))",
           foreground: "hsl(var(--card-foreground))",
         },
+        titleYellow: "hsl(var(--title-yellow))",
         formBg: "hsl(var(--form-bg))",
         formInput: "hsl(var(--form-input))",
         sidebar: {
