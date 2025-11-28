@@ -57,58 +57,49 @@ export const HeroSection = () => {
       />
       
       <div className="max-w-7xl mx-auto px-4 py-6 md:py-8 relative z-10">
-        <div className="grid lg:grid-cols-2 gap-8 items-start">
-          {/* Left promotional section */}
-          <div className="hidden lg:block animate-fade-in">
-            <div className="bg-white/95 backdrop-blur-sm rounded-xl p-8 shadow-2xl">
-              {/* Promo badge */}
-              <div className="bg-buttonYellow text-black font-bold text-center py-4 px-6 rounded-lg mb-6 transform hover:scale-105 transition-transform">
-                <div className="text-4xl mb-2">15% DI SCONTO</div>
-                <div className="text-lg">Se confermi l'intervento in prima visita!</div>
-              </div>
+        <div className="flex flex-col lg:flex-row gap-6 items-start justify-center lg:justify-end">
+          {/* Left promotional section - compact version */}
+          <div className="hidden lg:flex flex-col gap-4 max-w-xs animate-fade-in">
+            {/* Promo badge */}
+            <div className="bg-gradient-to-br from-buttonYellow to-yellow-300 text-black font-bold text-center py-6 px-6 rounded-2xl shadow-xl transform hover:scale-105 transition-all duration-300 border-4 border-white">
+              <div className="text-5xl mb-1 font-black">15%</div>
+              <div className="text-sm uppercase tracking-wider">Di Sconto</div>
+              <div className="text-xs mt-2 font-normal">Se confermi in prima visita</div>
+            </div>
 
-              {/* CTA Text */}
-              <div className="text-center mb-6">
-                <h3 className="text-2xl font-bold text-gray-900 mb-4">
-                  Stop all'umidità!
-                </h3>
-                <p className="text-lg text-gray-700 leading-relaxed">
-                  Proteggendo gli ambienti di casa tua potrai garantire il giusto benessere anche alla tua famiglia.
-                </p>
-              </div>
-
-              {/* Logos grid */}
-              <div className="grid grid-cols-3 gap-4 items-center justify-items-center pt-6 border-t border-gray-200">
+            {/* CTA card */}
+            <div className="bg-white/95 backdrop-blur-sm rounded-2xl p-6 shadow-xl">
+              <h3 className="text-xl font-bold bg-gradient-to-r from-primary-gradient-start to-primary-gradient-end bg-clip-text text-transparent mb-3 text-center">
+                Stop all'umidità!
+              </h3>
+              <p className="text-sm text-gray-700 leading-relaxed text-center">
+                Proteggi gli ambienti di casa tua e garantisci benessere alla tua famiglia.
+              </p>
+              
+              {/* Small logos */}
+              <div className="flex gap-3 items-center justify-center mt-4 pt-4 border-t border-gray-200">
                 <img 
                   src={garanzia30Anni}
-                  alt="30 anni di garanzia"
-                  className="h-20 w-auto"
+                  alt="30 anni"
+                  className="h-12 w-auto opacity-80 hover:opacity-100 transition-opacity"
                 />
                 <img 
                   src={anni70}
-                  alt="70 anni di esperienza"
-                  className="h-20 w-auto"
+                  alt="70 anni"
+                  className="h-12 w-auto opacity-80 hover:opacity-100 transition-opacity"
                 />
                 <img 
                   src={logoEuropa}
-                  alt="Logo Europa"
-                  className="h-20 w-auto"
-                />
-              </div>
-
-              <div className="mt-6 text-center">
-                <img 
-                  src={dal1954}
-                  alt="Dal 1954"
-                  className="h-32 w-auto mx-auto"
+                  alt="Europa"
+                  className="h-12 w-auto opacity-80 hover:opacity-100 transition-opacity"
                 />
               </div>
             </div>
           </div>
 
-          {/* Right form section */}
-          <div className="flex justify-center lg:justify-end">
-          <div className="w-full lg:w-1/2 max-w-md animate-slide-in-bottom">
+          {/* Form section - unchanged dimensions */}
+          <div className="w-full lg:w-auto flex justify-center">
+          <div className="w-full max-w-md animate-slide-in-bottom">
             <div 
               className="rounded-xl p-6 md:p-8 shadow-2xl"
               style={{
