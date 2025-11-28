@@ -7,6 +7,8 @@ import { Check } from "lucide-react";
 import heroBackground from "@/assets/hero-background.jpg";
 import garanzia30Anni from "@/assets/30-anni-garanzia.png";
 import dal1954 from "@/assets/dal-1954-new.png";
+import logoEuropa from "@/assets/logo-europa.png";
+import anni70 from "@/assets/70-anni.png";
 
 export const HeroSection = () => {
   const { toast } = useToast();
@@ -55,7 +57,57 @@ export const HeroSection = () => {
       />
       
       <div className="max-w-7xl mx-auto px-4 py-6 md:py-8 relative z-10">
-        <div className="flex justify-center lg:justify-end">
+        <div className="grid lg:grid-cols-2 gap-8 items-start">
+          {/* Left promotional section */}
+          <div className="hidden lg:block animate-fade-in">
+            <div className="bg-white/95 backdrop-blur-sm rounded-xl p-8 shadow-2xl">
+              {/* Promo badge */}
+              <div className="bg-buttonYellow text-black font-bold text-center py-4 px-6 rounded-lg mb-6 transform hover:scale-105 transition-transform">
+                <div className="text-4xl mb-2">15% DI SCONTO</div>
+                <div className="text-lg">Se confermi l'intervento in prima visita!</div>
+              </div>
+
+              {/* CTA Text */}
+              <div className="text-center mb-6">
+                <h3 className="text-2xl font-bold text-gray-900 mb-4">
+                  Stop all'umidità!
+                </h3>
+                <p className="text-lg text-gray-700 leading-relaxed">
+                  Proteggendo gli ambienti di casa tua potrai garantire il giusto benessere anche alla tua famiglia.
+                </p>
+              </div>
+
+              {/* Logos grid */}
+              <div className="grid grid-cols-3 gap-4 items-center justify-items-center pt-6 border-t border-gray-200">
+                <img 
+                  src={garanzia30Anni}
+                  alt="30 anni di garanzia"
+                  className="h-20 w-auto"
+                />
+                <img 
+                  src={anni70}
+                  alt="70 anni di esperienza"
+                  className="h-20 w-auto"
+                />
+                <img 
+                  src={logoEuropa}
+                  alt="Logo Europa"
+                  className="h-20 w-auto"
+                />
+              </div>
+
+              <div className="mt-6 text-center">
+                <img 
+                  src={dal1954}
+                  alt="Dal 1954"
+                  className="h-32 w-auto mx-auto"
+                />
+              </div>
+            </div>
+          </div>
+
+          {/* Right form section */}
+          <div className="flex justify-center lg:justify-end">
           <div className="w-full lg:w-1/2 max-w-md animate-slide-in-bottom">
             <div 
               className="rounded-xl p-6 md:p-8 shadow-2xl"
@@ -162,6 +214,7 @@ export const HeroSection = () => {
               </div>
               </form>
             </div>
+          </div>
           </div>
         </div>
       </div>
