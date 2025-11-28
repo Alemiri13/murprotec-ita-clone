@@ -69,13 +69,13 @@ export const HumidityTypes = () => {
                   alt={type.title}
                   className="w-full h-full object-cover rounded-lg"
                 />
-                <div className={`absolute ${index === 1 ? 'bottom-4' : 'top-4'} left-3 right-3 bg-white border-4 border-yellow-400 p-3 shadow-lg`}>
+                <div className={`absolute ${index === 1 ? 'bottom-4' : 'top-4'} left-3 right-3 bg-white border-4 border-buttonYellow p-3 shadow-lg`}>
                   <div className="flex items-start gap-1.5">
-                    <span className="text-yellow-400 text-2xl font-bold leading-none">"</span>
+                    <span className="text-buttonYellow text-2xl font-bold leading-none">"</span>
                     <p className="text-lg font-bold flex-1 leading-tight">
                       {type.quote}
                     </p>
-                    <span className="text-yellow-400 text-2xl font-bold leading-none self-end">"</span>
+                    <span className="text-buttonYellow text-2xl font-bold leading-none self-end">"</span>
                   </div>
                 </div>
               </div>
@@ -86,7 +86,7 @@ export const HumidityTypes = () => {
                 <div className="space-y-2">
                   {type.points.map((point, i) => (
                     <div key={i} className="flex items-start gap-2">
-                      <div className="bg-yellow-400 rounded-full p-1 flex-shrink-0 mt-0.5">
+                      <div className="bg-buttonYellow rounded-full p-1 flex-shrink-0 mt-0.5">
                         <Check className="w-4 h-4 text-white" />
                       </div>
                       <p className="text-sm text-gray-700">{point}</p>
@@ -101,12 +101,7 @@ export const HumidityTypes = () => {
         <div className="text-center">
           <button 
             onClick={scrollToForm}
-            className="font-bold text-lg px-12 py-4 rounded-full transition-transform hover:scale-105"
-            style={{
-              background: '#fbbf24',
-              color: '#000000',
-              boxShadow: 'inset 0 2px 4px rgba(0, 0, 0, 0.2)'
-            }}
+            className="bg-buttonYellow text-black font-bold text-lg px-12 py-4 rounded-full transition-transform hover:scale-105 shadow-[inset_0_2px_4px_rgba(0,0,0,0.2)]"
           >
             RICHIEDI DIAGNOSI GRATUITA
           </button>
