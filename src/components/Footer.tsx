@@ -1,3 +1,6 @@
+import logoEuropa from "@/assets/logo-europa.png";
+import dal1954 from "@/assets/dal-1954-new.png";
+
 export const Footer = () => {
   return (
     <footer className="bg-black text-white py-8 relative overflow-hidden">
@@ -14,6 +17,16 @@ export const Footer = () => {
             alt="70 anni di esperienza"
             width="111"
             height="108"
+            className="h-20 w-auto"
+          />
+          <img 
+            src={logoEuropa}
+            alt="Logo Europa"
+            className="h-20 w-auto"
+          />
+          <img 
+            src={dal1954}
+            alt="Dal 1954"
             className="h-20 w-auto"
           />
           <img 
@@ -34,7 +47,7 @@ export const Footer = () => {
         
         <div className="text-center text-sm">
           <p>
-            Murprotec España © 2025 |{" "}
+            Murprotec Italia © 2025 |{" "}
             <a 
               href="https://www.murprotec.es/aviso-legal/" 
               target="_blank" 

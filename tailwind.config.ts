@@ -55,6 +55,7 @@ export default {
           foreground: "hsl(var(--card-foreground))",
         },
         titleYellow: "hsl(var(--title-yellow))",
+        buttonYellow: "hsl(var(--button-yellow))",
         formBg: "hsl(var(--form-bg))",
         formInput: "hsl(var(--form-input))",
         sidebar: {

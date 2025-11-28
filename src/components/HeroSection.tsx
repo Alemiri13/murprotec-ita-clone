@@ -6,7 +6,7 @@ import { useToast } from "@/hooks/use-toast";
 import { Check } from "lucide-react";
 import heroBackground from "@/assets/hero-background.jpg";
 import garanzia30Anni from "@/assets/30-anni-garanzia.png";
-import dal1954 from "@/assets/dal-1954.png";
+import dal1954 from "@/assets/dal-1954-new.png";
 
 export const HeroSection = () => {
   const { toast } = useToast();
