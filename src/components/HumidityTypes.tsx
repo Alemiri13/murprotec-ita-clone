@@ -1,4 +1,8 @@
 import { Check } from "lucide-react";
+import condensaImg from "@/assets/condensa.jpg";
+import umiditaMuffaImg from "@/assets/umidita-muffa.jpg";
+import macchieImg from "@/assets/macchie.jpg";
+import umiditaRisalitaImg from "@/assets/umidita-risalita.jpg";
 
 export const HumidityTypes = () => {
   const scrollToForm = () => {
@@ -7,9 +11,9 @@ export const HumidityTypes = () => {
 
   const humidityTypes = [
     {
-      title: "Condensazione",
-      quote: "Dì addio a muffe e cattivi odori nella tua casa",
-      image: "https://cdn.lugc.link/831931a7-caf9-4964-ba08-4e4c0a12ce9f/-/preview/219x360/-/format/auto/",
+      title: "Condensa",
+      quote: "La condensa si forma quando l'umidità interna incontra superfici fredde, creando gocce d'acqua che favoriscono muffa e deterioramento.",
+      image: condensaImg,
       points: [
         "Eccesso di vapore acqueo nelle finestre.",
         "Macchie di muffa sulle pareti.",
@@ -17,23 +21,33 @@ export const HumidityTypes = () => {
       ]
     },
     {
-      title: "Capillarità",
+      title: "Umidità",
       quote: "La capillarità, l'umidità più comune nelle case",
-      image: "https://cdn.lugc.link/b5962751-9232-46b2-8c8b-2074955b627f/-/crop/683x1101/0,0/-/preview/220x357/-/format/auto/",
+      image: umiditaMuffaImg,
+      points: [
+        "La muffa si sviluppa in ambienti umidi e poco ventilati.",
+        "Può danneggiare muri, arredi e qualità dell'aria.",
+        "È il segnale che l'umidità non viene gestita correttamente."
+      ]
+    },
+    {
+      title: "Macchie",
+      quote: "Le macchie da umidità rivelano un problema di condensa o infiltrazioni che può portare alla formazione di muffa.",
+      image: macchieImg,
+      points: [
+        "Indicano la presenza di condensa o infiltrazioni laterali nascoste.",
+        "Possono rovinare intonaco, pittura e materiali nel tempo.",
+        "Sono spesso il primo segnale di un problema di umidità da risolvere alla radice."
+      ]
+    },
+    {
+      title: "Umidità di risalita",
+      quote: "Tipica in ambienti interrati e seminterrati come taverne.",
+      image: umiditaRisalitaImg,
       points: [
         "Salnitro e muffa sulle pareti.",
         "Distacco di pittura e rivestimenti.",
         "Maggiore consumo di riscaldamento a causa dell'umidità."
-      ]
-    },
-    {
-      title: "Infiltrazioni",
-      quote: "Le infiltrazioni, il maggior pericolo per la struttura del tuo edificio",
-      image: "https://cdn.lugc.link/f509da22-81b1-4a5e-b0bd-39bf9b52085f/-/crop/686x1102/0,5/-/preview/220x359/-/format/auto/",
-      points: [
-        "Macchie di umidità e salnitro su pareti e muri.",
-        "Distacco di pittura e rivestimenti.",
-        "Fondamenta e muri indeboliti strutturalmente."
       ]
     }
   ];
@@ -45,7 +59,7 @@ export const HumidityTypes = () => {
           Tipologie di umidità
         </h2>
         
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12 justify-items-center">
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12 justify-items-center">
           {humidityTypes.map((type, index) => (
             <div key={index} className="flex flex-col max-w-[280px]">
               {/* Image with overlay quote box */}
