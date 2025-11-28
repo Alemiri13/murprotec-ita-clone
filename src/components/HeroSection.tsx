@@ -7,6 +7,7 @@ import { Check } from "lucide-react";
 import heroBackground from "@/assets/hero-background.jpg";
 import garanzia30Anni from "@/assets/30-anni-garanzia.png";
 import dal1954 from "@/assets/dal-1954-new.png";
+import promoBanner from "@/assets/promo-banner.png";
 
 export const HeroSection = () => {
   const { toast } = useToast();
@@ -55,7 +56,15 @@ export const HeroSection = () => {
       />
       
       <div className="max-w-7xl mx-auto px-4 py-6 md:py-8 relative z-10">
-        <div className="flex justify-center lg:justify-end">
+        <div className="flex justify-center lg:justify-between items-center gap-8">
+          <div className="hidden lg:block flex-1 animate-slide-in-bottom">
+            <img 
+              src={promoBanner}
+              alt="Promo 15% di sconto"
+              className="w-full max-w-2xl rounded-3xl shadow-2xl"
+              loading="eager"
+            />
+          </div>
           <div className="w-full lg:w-1/2 max-w-md animate-slide-in-bottom">
             <div 
               className="rounded-xl p-6 md:p-8 shadow-2xl"
