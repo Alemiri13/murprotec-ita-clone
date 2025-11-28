@@ -9,9 +9,9 @@ export const HeroFeatures = () => {
         </h2>
         
         <div className="grid md:grid-cols-3 gap-8 items-start max-w-6xl mx-auto">
-          <div className="space-y-2">
+          <div className="space-y-3">
             <div>
-              <div className="flex items-center gap-3 mb-0.5">
+              <div className="flex items-center gap-3">
                 <div className="bg-accent rounded-full p-2 flex-shrink-0">
                   <Check className="w-5 h-5 text-accent-foreground" />
                 </div>
