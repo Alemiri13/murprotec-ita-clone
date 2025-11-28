@@ -5,6 +5,7 @@ import { Checkbox } from "@/components/ui/checkbox";
 import { useToast } from "@/hooks/use-toast";
 import { Check } from "lucide-react";
 import heroBackground from "@/assets/hero-background.jpg";
+import garanzia30Anni from "@/assets/30-anni-garanzia.png";
 
 export const HeroSection = () => {
   const { toast } = useToast();
@@ -62,9 +63,9 @@ export const HeroSection = () => {
               }}
             >
               <img 
-                src="https://cdn.lugc.link/7f84487f-e623-4e87-ad4a-f38398015340/-/preview/96x94/-/format/auto/"
-                alt=""
-                className="w-12 h-12 md:w-16 md:h-16 mx-auto mb-3"
+                src={garanzia30Anni}
+                alt="30 anni di garanzia"
+                className="w-20 h-20 md:w-24 md:h-24 mx-auto mb-3"
                 loading="eager"
               />
               <h2 className="text-xl md:text-2xl font-bold text-white mb-4 text-center">
