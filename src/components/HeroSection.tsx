@@ -57,13 +57,21 @@ export const HeroSection = () => {
       
       <div className="max-w-7xl mx-auto px-4 py-6 md:py-8 relative z-10">
         <div className="flex justify-center lg:justify-between items-center gap-8">
-          <div className="hidden lg:block flex-1 animate-slide-in-bottom">
+          <div className="hidden lg:block flex-1 animate-slide-in-bottom relative">
             <img 
               src={promoBanner}
               alt="Promo 15% di sconto"
               className="w-full max-w-2xl rounded-3xl shadow-2xl"
               loading="eager"
             />
+            <div className="absolute top-[15%] left-0 right-0 text-center">
+              <h2 className="text-4xl xl:text-5xl font-bold text-green-600 mb-2">
+                PROMO 15% DI SCONTO
+              </h2>
+              <p className="text-lg xl:text-xl text-green-600">
+                se confermi l'intervento in prima visita
+              </p>
+            </div>
           </div>
           <div className="w-full lg:w-1/2 max-w-md animate-slide-in-bottom">
             <div 
