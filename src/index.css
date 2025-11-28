@@ -67,9 +67,8 @@
     --secondary-foreground: 0 0% 100%;
     --muted: 210 40% 96.1%;
     --muted-foreground: 215.4 16.3% 46.9%;
-    --accent: 52 97% 51%;
+    --accent: 50 95% 51%;
     --accent-foreground: 235 42% 26%;
-    --primary-gradient: linear-gradient(135deg, hsl(213, 53%, 46%), hsl(242, 39%, 37%));
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 210 40% 98%;
     --border: 214.3 31.8% 91.4%;

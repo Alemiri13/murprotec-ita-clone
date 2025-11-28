@@ -60,7 +60,7 @@ export const HeroSection = () => {
             <div 
               className="rounded-xl p-6 md:p-8 shadow-2xl"
               style={{
-                background: 'linear-gradient(to bottom, #306DB4 0%, #262A5E 100%)'
+                background: 'linear-gradient(to bottom, #3d2778 0%, #000000 100%)'
               }}
             >
               <img 
@@ -72,7 +72,7 @@ export const HeroSection = () => {
               <p className="text-xs text-white/80 text-center mb-2">
                 *Per gli interventi contro la risalita capillare
               </p>
-              <h2 className="text-xl md:text-2xl font-bold text-white mb-4 text-center" style={{ color: '#F8DB0C' }}>
+              <h2 className="text-xl md:text-2xl font-bold text-white mb-4 text-center">
                 Richiedi una diagnosi gratuita
               </h2>
             <form onSubmit={handleSubmit} className="space-y-3 formulario">

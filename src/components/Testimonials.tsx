@@ -96,7 +96,7 @@ export const Testimonials = () => {
             onClick={scrollToForm}
             className="font-bold text-lg px-12 py-4 rounded-full transition-transform hover:scale-105"
             style={{
-              background: '#F8DB0C',
+              background: '#fbbf24',
               color: '#000000',
               boxShadow: 'inset 0 2px 4px rgba(0, 0, 0, 0.2)'
             }}
