@@ -6,7 +6,7 @@ export const VideoTestimonials = () => {
   return (
     <section className="py-16 bg-muted/30">
       <div className="max-w-7xl mx-auto px-4">
-        <h3 className="text-2xl md:text-3xl font-titillium font-light text-center mb-4 text-primary">
+        <h3 className="text-2xl md:text-3xl font-titillium font-light text-center mb-4 bg-gradient-to-r from-primary-gradient-start to-primary-gradient-end bg-clip-text text-transparent">
           I <span className="font-bold">nostri Clienti</span> raccontano come hanno{" "}
           <span className="font-bold">Eliminato</span> l'<span className="font-bold">Umidità</span> dalle loro case
         </h3>
@@ -17,14 +17,14 @@ export const VideoTestimonials = () => {
             <div className="relative w-full pb-[56.25%] bg-black rounded-lg overflow-hidden mb-4">
               <iframe
                 className="absolute top-0 left-0 w-full h-full"
-                src="https://www.youtube.com/embed/Qa--YK5YGPI"
-                title="Video testimonianza Oliver Torres"
+                src="https://www.youtube.com/embed/IFH5OpOm7r4"
+                title="Video testimonianza Ravenna"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                 allowFullScreen
               />
             </div>
             <p className="text-center text-muted-foreground">
-              Oliver Torres, calciatore del Sevilla FC racconta la sua esperienza con l'umidità e Murprotec.
+              Raccontiamo la storia di una proprietaria di un attico a Ravenna che per anni ha combattuto contro un problema sempre più diffuso: muffa, aria pesante e umidità persistente.
             </p>
           </div>
 
@@ -33,14 +33,14 @@ export const VideoTestimonials = () => {
             <div className="relative w-full pb-[56.25%] bg-black rounded-lg overflow-hidden mb-4">
               <iframe
                 className="absolute top-0 left-0 w-full h-full"
-                src="https://www.youtube.com/embed/Qx_U10SXOR4"
-                title="Video testimonianza Eva e Damián"
+                src="https://www.youtube.com/embed/uFi0i8q3KU0"
+                title="Video testimonianza famiglia ligure"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                 allowFullScreen
               />
             </div>
             <p className="text-center text-muted-foreground">
-              Murprotec pone fine all'umidità nella casa di Eva e Damián, a Minorca.
+              In questa video testimonianza una famiglia ligure racconta come la muffa aveva invaso la loro abitazione, causando odori forti, pareti umide e disagi quotidiani.
             </p>
           </div>
 
