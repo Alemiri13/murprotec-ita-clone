@@ -147,12 +147,7 @@ export const HeroSection = () => {
               <input type="hidden" name="comentarios" value="" />
               <Button 
                 type="submit" 
-                className="w-full font-bold text-base md:text-lg py-5 md:py-6 rounded-full border-none"
-                style={{
-                  background: '#fbbf24',
-                  color: '#000000',
-                  boxShadow: 'inset 0 2px 4px rgba(0, 0, 0, 0.2)'
-                }}
+                className="w-full font-bold text-base md:text-lg py-5 md:py-6 rounded-full border-none bg-accent text-accent-foreground hover:bg-accent/90"
               >
                 RICHIEDI DIAGNOSI GRATUITA
               </Button>

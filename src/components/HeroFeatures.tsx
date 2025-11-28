@@ -15,7 +15,7 @@ export const HeroFeatures = () => {
                 <div className="bg-accent rounded-full p-2 flex-shrink-0 mt-1">
                   <Check className="w-5 h-5 text-accent-foreground" />
                 </div>
-                <p className="text-base">Fino a 30 anni di garanzia certificata*</p>
+                <p className="text-base">Fino a 30 anni di garanzia certificata</p>
               </div>
               <p className="text-xs text-muted-foreground ml-12">*Per gli interventi contro la risalita capillare</p>
             </div>
