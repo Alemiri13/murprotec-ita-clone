@@ -7,8 +7,6 @@ import { Check } from "lucide-react";
 import heroBackground from "@/assets/hero-background.jpg";
 import garanzia30Anni from "@/assets/30-anni-garanzia.png";
 import dal1954 from "@/assets/dal-1954-new.png";
-import logoEuropa from "@/assets/logo-europa.png";
-import anni70 from "@/assets/70-anni.png";
 
 export const HeroSection = () => {
   const { toast } = useToast();
@@ -57,49 +55,8 @@ export const HeroSection = () => {
       />
       
       <div className="max-w-7xl mx-auto px-4 py-6 md:py-8 relative z-10">
-        <div className="flex flex-col lg:flex-row gap-6 items-start justify-center lg:justify-end">
-          {/* Left promotional section - compact version */}
-          <div className="hidden lg:flex flex-col gap-4 max-w-xs animate-fade-in">
-            {/* Promo badge */}
-            <div className="bg-gradient-to-br from-buttonYellow to-yellow-300 text-black font-bold text-center py-6 px-6 rounded-2xl shadow-xl transform hover:scale-105 transition-all duration-300 border-4 border-white">
-              <div className="text-5xl mb-1 font-black">15%</div>
-              <div className="text-sm uppercase tracking-wider">Di Sconto</div>
-              <div className="text-xs mt-2 font-normal">Se confermi in prima visita</div>
-            </div>
-
-            {/* CTA card */}
-            <div className="bg-white/95 backdrop-blur-sm rounded-2xl p-6 shadow-xl">
-              <h3 className="text-xl font-bold bg-gradient-to-r from-primary-gradient-start to-primary-gradient-end bg-clip-text text-transparent mb-3 text-center">
-                Stop all'umidità!
-              </h3>
-              <p className="text-sm text-gray-700 leading-relaxed text-center">
-                Proteggi gli ambienti di casa tua e garantisci benessere alla tua famiglia.
-              </p>
-              
-              {/* Small logos */}
-              <div className="flex gap-3 items-center justify-center mt-4 pt-4 border-t border-gray-200">
-                <img 
-                  src={garanzia30Anni}
-                  alt="30 anni"
-                  className="h-12 w-auto opacity-80 hover:opacity-100 transition-opacity"
-                />
-                <img 
-                  src={anni70}
-                  alt="70 anni"
-                  className="h-12 w-auto opacity-80 hover:opacity-100 transition-opacity"
-                />
-                <img 
-                  src={logoEuropa}
-                  alt="Europa"
-                  className="h-12 w-auto opacity-80 hover:opacity-100 transition-opacity"
-                />
-              </div>
-            </div>
-          </div>
-
-          {/* Form section - unchanged dimensions */}
-          <div className="w-full lg:w-auto flex justify-center">
-          <div className="w-full max-w-md animate-slide-in-bottom">
+        <div className="flex justify-center lg:justify-end">
+          <div className="w-full lg:w-1/2 max-w-md animate-slide-in-bottom">
             <div 
               className="rounded-xl p-6 md:p-8 shadow-2xl"
               style={{
@@ -205,7 +162,6 @@ export const HeroSection = () => {
               </div>
               </form>
             </div>
-          </div>
           </div>
         </div>
       </div>
