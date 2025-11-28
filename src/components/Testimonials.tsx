@@ -1,6 +1,7 @@
 import monicaMicci from "@/assets/monica_micci.png";
 import mauroTognin from "@/assets/mauro_tognin.png";
 import lauraManaresi from "@/assets/laura_manaresi.png";
+import testimonialsBackground from "@/assets/testimonials-background.jpg";
 
 export const Testimonials = () => {
   const scrollToForm = () => {
@@ -12,7 +13,7 @@ export const Testimonials = () => {
       <div 
         className="absolute inset-0 z-0"
         style={{
-          backgroundImage: 'url(https://cdn.lugc.link/9a18d8d8-c8d7-4cdb-b66a-33457cc2c71c/-/stretch/off/-/resize/x688/-/format/auto/)',
+          backgroundImage: `url(${testimonialsBackground})`,
           backgroundSize: 'cover',
           backgroundPosition: 'center',
           backgroundAttachment: 'fixed',
