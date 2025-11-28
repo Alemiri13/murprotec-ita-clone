@@ -64,7 +64,7 @@ export const HeroSection = () => {
               className="w-full max-w-2xl rounded-3xl shadow-2xl"
               loading="eager"
             />
-            <div className="absolute top-[22%] left-0 right-0 text-center">
+            <div className="absolute top-[22%] left-0 right-[10%] text-center px-8">
               <h2 className="text-4xl xl:text-5xl font-bold text-green-600 mb-2">
                 PROMO 15% DI SCONTO
               </h2>
