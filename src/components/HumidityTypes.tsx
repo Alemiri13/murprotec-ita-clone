@@ -69,7 +69,7 @@ export const HumidityTypes = () => {
                   alt={type.title}
                   className="w-full h-full object-cover rounded-lg"
                 />
-                <div className={`absolute ${index === 1 ? 'bottom-4' : 'top-4'} left-3 right-3 bg-white border-4 border-buttonYellow p-3 shadow-lg`}>
+                <div className={`absolute ${index === 1 || index === 3 ? 'bottom-4' : 'top-4'} left-3 right-3 bg-white border-4 border-buttonYellow p-3 shadow-lg`}>
                   <div className="flex items-start gap-1.5">
                     <span className="text-buttonYellow text-2xl font-bold leading-none">"</span>
                     <p className="text-lg font-bold flex-1 leading-tight">
