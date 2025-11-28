@@ -94,12 +94,7 @@ export const Testimonials = () => {
         <div className="text-center">
           <button 
             onClick={scrollToForm}
-            className="font-bold text-lg px-12 py-4 rounded-full transition-transform hover:scale-105"
-            style={{
-              background: '#fbbf24',
-              color: '#000000',
-              boxShadow: 'inset 0 2px 4px rgba(0, 0, 0, 0.2)'
-            }}
+            className="bg-buttonYellow text-black font-bold text-lg px-12 py-4 rounded-full transition-transform hover:scale-105 shadow-[inset_0_2px_4px_rgba(0,0,0,0.2)]"
           >
             RICHIEDI DIAGNOSI GRATUITA
           </button>

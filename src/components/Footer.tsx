@@ -1,5 +1,6 @@
 import logoEuropa from "@/assets/logo-europa.png";
 import dal1954 from "@/assets/dal-1954-new.png";
+import anni70 from "@/assets/70-anni.png";
 
 export const Footer = () => {
   return (
@@ -13,10 +14,8 @@ export const Footer = () => {
       <div className="max-w-7xl mx-auto px-4 relative z-10">
         <div className="flex flex-col md:flex-row items-center justify-center gap-6 md:gap-8 mb-6">
           <img 
-            src="https://cdn.lugc.link/b09cef23-0b8e-449f-9d2e-e257f5b55045/-/preview/111x108/-/format/auto/"
+            src={anni70}
             alt="70 anni di esperienza"
-            width="111"
-            height="108"
             className="h-20 w-auto"
           />
           <img 

@@ -6,7 +6,7 @@ export const VideoTestimonials = () => {
   return (
     <section className="py-16 bg-muted/30">
       <div className="max-w-7xl mx-auto px-4">
-        <h3 className="text-2xl md:text-3xl font-titillium font-light text-center mb-4 bg-gradient-to-r from-primary-gradient-start to-primary-gradient-end bg-clip-text text-transparent">
+        <h3 className="text-2xl md:text-3xl font-light text-center mb-4 text-titleYellow">
           I <span className="font-bold">nostri Clienti</span> raccontano come hanno{" "}
           <span className="font-bold">Eliminato</span> l'<span className="font-bold">Umidità</span> dalle loro case
         </h3>
@@ -64,12 +64,7 @@ export const VideoTestimonials = () => {
         <div className="text-center mt-12">
           <button 
             onClick={scrollToForm}
-            className="font-bold text-lg px-12 py-4 rounded-full transition-transform hover:scale-105"
-            style={{
-              background: '#fbbf24',
-              color: '#000000',
-              boxShadow: 'inset 0 2px 4px rgba(0, 0, 0, 0.2)'
-            }}
+            className="bg-buttonYellow text-black font-bold text-lg px-12 py-4 rounded-full transition-transform hover:scale-105 shadow-[inset_0_2px_4px_rgba(0,0,0,0.2)]"
           >
             RICHIEDI DIAGNOSI GRATUITA
           </button>
