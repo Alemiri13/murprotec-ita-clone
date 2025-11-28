@@ -58,7 +58,10 @@ export const HeroSection = () => {
         <div className="flex justify-center lg:justify-end">
           <div className="w-full lg:w-1/2 max-w-md animate-slide-in-bottom">
             <div 
-              className="rounded-xl p-6 md:p-8 shadow-2xl bg-primary"
+              className="rounded-xl p-6 md:p-8 shadow-2xl"
+              style={{
+                background: 'linear-gradient(to bottom, #3d2778 0%, #000000 100%)'
+              }}
             >
               <img 
                 src={garanzia30Anni}
@@ -66,12 +69,12 @@ export const HeroSection = () => {
                 className="w-20 h-20 md:w-24 md:h-24 mx-auto mb-3"
                 loading="eager"
               />
-              <h2 className="text-xl md:text-2xl font-bold text-white mb-4 text-center">
-                Richiedi una diagnosi gratuita*
-              </h2>
-              <p className="text-xs text-white/80 text-center mb-4">
+              <p className="text-xs text-white/80 text-center mb-2">
                 *Per gli interventi contro la risalita capillare
               </p>
+              <h2 className="text-xl md:text-2xl font-bold text-white mb-4 text-center">
+                Richiedi una diagnosi gratuita
+              </h2>
             <form onSubmit={handleSubmit} className="space-y-3 formulario">
               <Input
                 placeholder="Nome"
@@ -144,7 +147,12 @@ export const HeroSection = () => {
               <input type="hidden" name="comentarios" value="" />
               <Button 
                 type="submit" 
-                className="w-full font-bold text-base md:text-lg py-5 md:py-6 rounded-full border-none bg-accent text-accent-foreground hover:bg-accent/90"
+                className="w-full font-bold text-base md:text-lg py-5 md:py-6 rounded-full border-none"
+                style={{
+                  background: '#fbbf24',
+                  color: '#000000',
+                  boxShadow: 'inset 0 2px 4px rgba(0, 0, 0, 0.2)'
+                }}
               >
                 RICHIEDI DIAGNOSI GRATUITA
               </Button>
