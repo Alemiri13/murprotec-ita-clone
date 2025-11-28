@@ -48,7 +48,7 @@ export const HeroSection = () => {
       <div 
         className="absolute inset-0"
         style={{
-          backgroundImage: `url(${heroBackground})`,
+          backgroundImage: 'url(https://cdn.lugc.link/9a18d8d8-c8d7-4cdb-b66a-33457cc2c71c/-/stretch/off/-/resize/x688/-/format/auto/)',
           backgroundSize: 'cover',
           backgroundPosition: 'center',
         }}
