@@ -9,13 +9,14 @@ export const Benefits = () => {
         </h2>
         
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 max-w-6xl mx-auto">
-          <div className="text-center">
+          <div className="text-center animate-scale-in\">
             <img 
               src="https://cdn.lugc.link/4c6e7ca7-ffe2-4e39-928c-8b1244784bf2/-/preview/64x76/-/format/auto/"
-              alt=""
-              className="mx-auto mb-4"
+              alt="Trattamenti umidità"
+              className="mx-auto mb-4\"
               width="64"
               height="76"
+              loading="lazy"
             />
             <p className="font-semibold">
               Trattamenti per tutti i tipi di umidità
