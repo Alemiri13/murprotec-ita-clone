@@ -9,24 +9,24 @@ export const HeroFeatures = () => {
         </h2>
         
         <div className="grid md:grid-cols-3 gap-8 items-start max-w-6xl mx-auto">
-          <div className="space-y-4">
+          <div className="space-y-2">
             <div>
-              <div className="flex items-start gap-3 mb-1">
-                <div className="bg-accent rounded-full p-2 flex-shrink-0 mt-1">
+              <div className="flex items-center gap-3 mb-0.5">
+                <div className="bg-accent rounded-full p-2 flex-shrink-0">
                   <Check className="w-5 h-5 text-accent-foreground" />
                 </div>
                 <p className="text-base">Fino a 30 anni di garanzia certificata</p>
               </div>
               <p className="text-xs text-muted-foreground ml-12">*Per gli interventi contro la risalita capillare</p>
             </div>
-            <div className="flex items-start gap-3">
-              <div className="bg-accent rounded-full p-2 flex-shrink-0 mt-1">
+            <div className="flex items-center gap-3">
+              <div className="bg-accent rounded-full p-2 flex-shrink-0">
                 <Check className="w-5 h-5 text-accent-foreground" />
               </div>
               <p className="text-base">Più di 70 anni di esperienza</p>
             </div>
-            <div className="flex items-start gap-3">
-              <div className="bg-accent rounded-full p-2 flex-shrink-0 mt-1">
+            <div className="flex items-center gap-3">
+              <div className="bg-accent rounded-full p-2 flex-shrink-0">
                 <Check className="w-5 h-5 text-accent-foreground" />
               </div>
               <p className="text-base">Più di 19.000 clienti soddisfatti nel 2025</p>
