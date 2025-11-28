@@ -6,9 +6,8 @@ export const VideoTestimonials = () => {
   return (
     <section className="py-16 bg-muted/30">
       <div className="max-w-7xl mx-auto px-4">
-        <h3 className="text-2xl md:text-3xl font-light text-center mb-4 text-titleYellow">
-          I <span className="font-bold">nostri Clienti</span> raccontano come hanno{" "}
-          <span className="font-bold">Eliminato</span> l'<span className="font-bold">Umidità</span> dalle loro case
+        <h3 className="text-2xl md:text-3xl font-bold text-center mb-4 text-titleYellow">
+          I nostri Clienti raccontano come hanno Eliminato l'Umidità dalle loro case
         </h3>
         
         <div className="grid md:grid-cols-3 gap-8 mt-12">
