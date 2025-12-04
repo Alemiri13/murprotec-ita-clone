@@ -44,20 +44,21 @@ export const HeroSection = () => {
   };
 
   return (
-    <section className="relative overflow-hidden py-6 md:py-8">
+    <section className="relative overflow-hidden py-4 md:py-6">
       <div 
         className="absolute inset-0"
         style={{
           backgroundImage: `url(${heroBackground})`,
-          backgroundSize: 'cover',
-          backgroundPosition: 'center',
+          backgroundSize: 'contain',
+          backgroundPosition: 'left center',
+          backgroundRepeat: 'no-repeat',
         }}
       />
       
       <div className="max-w-7xl mx-auto px-4 relative z-10 flex items-center justify-end">
         <div className="flex justify-end items-center w-full">
-          <div className="w-full max-w-sm animate-slide-in-bottom mr-0 md:mr-0">
-            <div 
+          <div className="w-full max-w-sm animate-slide-in-bottom mr-4">
+            <div
               className="rounded-xl p-5 md:p-6 shadow-2xl"
               style={{
                 background: 'linear-gradient(to bottom, #262A5E 0%, #000000 100%)'
