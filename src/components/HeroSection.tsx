@@ -44,7 +44,7 @@ export const HeroSection = () => {
   };
 
   return (
-    <section className="relative overflow-hidden min-h-screen">
+    <section className="relative overflow-hidden py-8 md:py-12">
       <div 
         className="absolute inset-0"
         style={{
@@ -54,9 +54,9 @@ export const HeroSection = () => {
         }}
       />
       
-      <div className="max-w-7xl mx-auto px-4 pt-[22px] pb-12 md:pb-16 relative z-10 flex items-center justify-end min-h-screen">
+      <div className="max-w-7xl mx-auto px-4 relative z-10 flex items-center justify-end">
         <div className="flex justify-end items-center w-full">
-          <div className="w-full max-w-md animate-slide-in-bottom mr-4 md:mr-8">
+          <div className="w-full max-w-md animate-slide-in-bottom mr-0 md:mr-4">
             <div 
               className="rounded-xl p-6 md:p-8 shadow-2xl"
               style={{
@@ -66,7 +66,7 @@ export const HeroSection = () => {
               <img 
                 src={garanzia30Anni}
                 alt="30 anni di garanzia"
-                className="w-24 h-auto md:w-32 mx-auto mb-3"
+                className="w-20 h-auto md:w-24 mx-auto mb-3"
                 loading="eager"
               />
               <p className="text-xs text-white/80 text-center mb-2">
