@@ -4,7 +4,7 @@ import { Input } from "@/components/ui/input";
 import { Checkbox } from "@/components/ui/checkbox";
 import { useToast } from "@/hooks/use-toast";
 import { Check } from "lucide-react";
-import heroBackground from "@/assets/immagine_hero.png";
+import heroBackground from "@/assets/immagine_hero_1.png";
 import garanzia30Anni from "@/assets/30-anni-garanzia.png";
 import dal1954 from "@/assets/dal-1954-new.png";
 
@@ -49,15 +49,14 @@ export const HeroSection = () => {
         className="absolute inset-0"
         style={{
           backgroundImage: `url(${heroBackground})`,
-          backgroundSize: 'contain',
-          backgroundPosition: 'left center',
-          backgroundRepeat: 'no-repeat',
+          backgroundSize: 'cover',
+          backgroundPosition: 'center',
         }}
       />
       
       <div className="max-w-7xl mx-auto px-4 relative z-10 flex items-center justify-end">
         <div className="flex justify-end items-center w-full">
-          <div className="w-full max-w-sm animate-slide-in-bottom mr-4">
+          <div className="w-full max-w-sm animate-slide-in-bottom mr-0">
             <div
               className="rounded-xl p-5 md:p-6 shadow-2xl"
               style={{
