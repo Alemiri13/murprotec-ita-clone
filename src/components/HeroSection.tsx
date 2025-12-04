@@ -4,10 +4,9 @@ import { Input } from "@/components/ui/input";
 import { Checkbox } from "@/components/ui/checkbox";
 import { useToast } from "@/hooks/use-toast";
 import { Check } from "lucide-react";
-import heroBackground from "@/assets/hero-background.jpg";
+import heroBackground from "@/assets/immagine_hero.png";
 import garanzia30Anni from "@/assets/30-anni-garanzia.png";
 import dal1954 from "@/assets/dal-1954-new.png";
-import promoBanner from "@/assets/murpromo.png";
 
 export const HeroSection = () => {
   const { toast } = useToast();
@@ -49,54 +48,19 @@ export const HeroSection = () => {
       <div 
         className="absolute inset-0"
         style={{
-          backgroundImage: 'url(https://cdn.lugc.link/9a18d8d8-c8d7-4cdb-b66a-33457cc2c71c/-/stretch/off/-/resize/x688/-/format/auto/)',
+          backgroundImage: `url(${heroBackground})`,
           backgroundSize: 'cover',
           backgroundPosition: 'center',
         }}
       />
       
       <div className="max-w-7xl mx-auto px-4 pt-[22px] pb-12 md:pb-16 relative z-10 flex items-center justify-center min-h-screen">
-        <div className="flex justify-center lg:justify-between items-center gap-8 w-full">
-          <div className="hidden lg:block flex-1 animate-slide-in-bottom relative">
-            <img 
-              src={promoBanner}
-              alt="Promo 15% di sconto"
-              className="w-full max-w-2xl rounded-3xl shadow-2xl"
-              loading="eager"
-            />
-            <div className="absolute top-[22%] left-0 right-[10%] text-center px-8">
-              <style>{`
-                @keyframes pulse-scale {
-                  0%, 100% { transform: scale(1); }
-                  50% { transform: scale(1.08); }
-                }
-                @keyframes shimmer {
-                  0% { text-shadow: 0 0 10px rgba(255,255,255,0.3); }
-                  50% { text-shadow: 0 0 20px rgba(255,255,255,0.6); }
-                  100% { text-shadow: 0 0 10px rgba(255,255,255,0.3); }
-                }
-                .promo-badge {
-                  animation: pulse-scale 2s ease-in-out infinite;
-                }
-                .promo-text {
-                  animation: shimmer 2s ease-in-out infinite;
-                }
-              `}</style>
-              <div className="promo-badge inline-block bg-gradient-to-br from-red-600 via-red-500 to-orange-500 px-6 py-3 rounded-full shadow-2xl border-2 border-white/30 backdrop-blur-sm">
-                <h2 className="promo-text text-3xl md:text-4xl xl:text-5xl font-black text-white mb-2 drop-shadow-xl tracking-wider">
-                  🎉 SCONTO 15%! 🎉
-                </h2>
-                <p className="text-xs md:text-sm xl:text-base font-black text-white drop-shadow-lg uppercase tracking-wider letter-spacing">
-                  ⚡ SE CONFERMI IN PRIMA VISITA⚡
-                </p>
-              </div>
-            </div>
-          </div>
-          <div className="w-full lg:w-1/2 max-w-md animate-slide-in-bottom">
+        <div className="flex justify-center items-center w-full">
+          <div className="w-full max-w-md animate-slide-in-bottom">
             <div 
               className="rounded-xl p-6 md:p-8 shadow-2xl"
               style={{
-                background: 'linear-gradient(to bottom, #3d2778 0%, #000000 100%)'
+                background: 'linear-gradient(to bottom, #262A5E 0%, #000000 100%)'
               }}
             >
               <img 

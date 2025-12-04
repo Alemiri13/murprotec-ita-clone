@@ -17,12 +17,6 @@ export default defineConfig(({ mode }) => ({
   },
   build: {
     target: "esnext",
-    minify: "terser",
-    terserOptions: {
-      compress: {
-        drop_console: true,
-      },
-    },
     rollupOptions: {
       output: {
         manualChunks: {
@@ -31,6 +25,5 @@ export default defineConfig(({ mode }) => ({
         },
       },
     },
-    reportCompressedSize: false,
   },
 }));
