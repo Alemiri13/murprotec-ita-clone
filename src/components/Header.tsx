@@ -14,7 +14,7 @@ export const Header = () => {
         />
         <a 
           href="tel:800135494" 
-          className="text-2xl font-bold transition-colors text-[#00A651] hover:opacity-80"
+          className="text-xl font-bold transition-colors bg-[#00A651] text-white px-4 py-2 rounded-lg hover:bg-[#008c44]"
         >
           800 135 494
         </a>
