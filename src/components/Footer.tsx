@@ -66,7 +66,7 @@ export const Footer = () => {
           
         </div>
         
-        <div className="text-center text-sm"> /* Adjusted text size for better readability */
+        <div className="text-center text-sm"> 
           <p>
             Murprotec Italia © 2025 |{" "}
             <a 
