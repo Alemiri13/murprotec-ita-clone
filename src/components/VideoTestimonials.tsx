@@ -48,14 +48,14 @@ export const VideoTestimonials = () => {
             <div className="relative w-full pb-[56.25%] bg-black rounded-lg overflow-hidden mb-4">
               <iframe
                 className="absolute top-0 left-0 w-full h-full"
-                src="https://www.youtube.com/embed/DbVF42a2vX0"
-                title="Video testimonianza Vanessa Pérez"
+                src="https://www.youtube.com/embed/tDmqpv2SyCE"
+                title="Video testimonianza Santa Marinella"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                 allowFullScreen
               />
             </div>
             <p className="text-center text-muted-foreground">
-              Vanessa Pérez, cliente della Catalogna racconta come aumentavano le umidità in casa sua e come Murprotec ha posto fine definitivamente ai suoi problemi di umidità.
+              In questo video viene raccontata l'esperienza di una famiglia che vive in una villetta a Santa Marinella, in provincia di Roma, alle prese con un grave problema di umidità diffusa.
             </p>
           </div>
         </div>

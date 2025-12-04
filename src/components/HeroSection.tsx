@@ -4,7 +4,7 @@ import { Input } from "@/components/ui/input";
 import { Checkbox } from "@/components/ui/checkbox";
 import { useToast } from "@/hooks/use-toast";
 import { Check } from "lucide-react";
-import heroBackground from "@/assets/immagine_hero_1.png";
+import heroBackground from "@/assets/hero5.png";
 import garanzia30Anni from "@/assets/30-anni-garanzia.png";
 import dal1954 from "@/assets/dal-1954-new.png";
 
@@ -44,21 +44,22 @@ export const HeroSection = () => {
   };
 
   return (
-    <section className="relative overflow-hidden py-4 md:py-6">
+    <section className="relative overflow-hidden pt-0 pb-10 md:pb-12">
       <div 
         className="absolute inset-0"
         style={{
           backgroundImage: `url(${heroBackground})`,
           backgroundSize: 'cover',
           backgroundPosition: 'center',
+          backgroundRepeat: 'no-repeat',
         }}
       />
       
-      <div className="max-w-7xl mx-auto px-4 relative z-10 flex items-center justify-end">
+      <div className="max-w-7xl mx-auto px-4 relative z-10 flex items-center justify-end mt-8 md:mt-12">
         <div className="flex justify-end items-center w-full">
-          <div className="w-full max-w-sm animate-slide-in-bottom mr-0">
+          <div className="w-full max-w-xs animate-slide-in-bottom ml-20" style={{ filter: 'drop-shadow(0 10px 20px rgba(255, 193, 7, 0.2))' }}>
             <div
-              className="rounded-xl p-5 md:p-6 shadow-2xl"
+              className="rounded-xl p-4 md:p-4 shadow-2xl"
               style={{
                 background: 'linear-gradient(to bottom, #262A5E 0%, #000000 100%)'
               }}
@@ -66,16 +67,16 @@ export const HeroSection = () => {
               <img 
                 src={garanzia30Anni}
                 alt="30 anni di garanzia"
-                className="w-16 h-auto md:w-20 mx-auto mb-2"
+                className="w-12 h-auto md:w-16 mx-auto mb-1 -mt-4"
                 loading="eager"
               />
               <p className="text-xs text-white/80 text-center mb-1">
                 *Per gli interventi contro la risalita capillare
               </p>
-              <h2 className="text-lg md:text-xl font-bold text-white mb-3 text-center">
+              <h2 className="text-base md:text-lg font-bold text-white mb-2 text-center">
                 Richiedi una diagnosi gratuita
               </h2>
-            <form onSubmit={handleSubmit} className="space-y-2 formulario">
+            <form onSubmit={handleSubmit} className="space-y-1.5 formulario">
               <Input
                 placeholder="Nome"
                 value={formData.nome}
@@ -147,16 +148,21 @@ export const HeroSection = () => {
               <input type="hidden" name="comentarios" value="" />
               <Button 
                 type="submit" 
-                className="w-full font-bold text-base md:text-lg py-5 md:py-6 rounded-full border-none bg-accent text-accent-foreground hover:bg-accent/90"
+                className="w-full font-bold text-sm md:text-base py-3 md:py-4 rounded-full border-none bg-accent text-accent-foreground hover:bg-accent/90"
               >
                 RICHIEDI DIAGNOSI GRATUITA
               </Button>
               
-              <div className="flex justify-center mt-3">
+              <div className="flex justify-center mt-6" style={{ marginTop: '1rem' }}>
                 <img 
                   src={dal1954}
                   alt="Dal 1954"
-                  className="w-24 h-24 md:w-32 md:h-32"
+                  className="w-16 h-16 md:w-20 md:h-20 rounded-lg"
+                  style={{
+                    border: '3px solid',
+                    borderColor: '#FFC000',
+                    boxShadow: '0 0 12px rgba(255, 192, 0, 0.3)',
+                  }}
                   loading="lazy"
                 />
               </div>

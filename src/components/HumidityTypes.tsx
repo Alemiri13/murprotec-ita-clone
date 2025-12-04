@@ -21,8 +21,8 @@ export const HumidityTypes = () => {
       ]
     },
     {
-      title: "Umidità",
-      quote: "La capillarità, l'umidità più comune nelle case",
+      title: "Muffa",
+      quote: "La muffa sulle pareti è un fungo che si sviluppa in ambienti umidi e poco ventilati, rovinando le superfici e compromettendo la salubrità degli spazi.",
       image: umiditaMuffaImg,
       points: [
         "La muffa si sviluppa in ambienti umidi e poco ventilati.",
