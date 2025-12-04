@@ -44,13 +44,14 @@ export const HeroSection = () => {
   };
 
   return (
-    <section className="relative overflow-hidden py-6 md:py-8">
+    <section className="relative overflow-hidden bg-[#f5f5f5]" style={{ minHeight: '520px' }}>
       <div 
         className="absolute inset-0"
         style={{
           backgroundImage: `url(${heroBackground})`,
-          backgroundSize: 'cover',
-          backgroundPosition: 'center',
+          backgroundSize: 'contain',
+          backgroundPosition: 'left center',
+          backgroundRepeat: 'no-repeat',
         }}
       />
       
