@@ -44,7 +44,7 @@ export const HeroSection = () => {
   };
 
   return (
-    <section className="relative overflow-hidden py-8 md:py-12">
+    <section className="relative overflow-hidden py-6 md:py-8">
       <div 
         className="absolute inset-0"
         style={{
@@ -56,9 +56,9 @@ export const HeroSection = () => {
       
       <div className="max-w-7xl mx-auto px-4 relative z-10 flex items-center justify-end">
         <div className="flex justify-end items-center w-full">
-          <div className="w-full max-w-md animate-slide-in-bottom mr-0 md:mr-4">
+          <div className="w-full max-w-sm animate-slide-in-bottom mr-0 md:mr-0">
             <div 
-              className="rounded-xl p-6 md:p-8 shadow-2xl"
+              className="rounded-xl p-5 md:p-6 shadow-2xl"
               style={{
                 background: 'linear-gradient(to bottom, #262A5E 0%, #000000 100%)'
               }}
@@ -66,16 +66,16 @@ export const HeroSection = () => {
               <img 
                 src={garanzia30Anni}
                 alt="30 anni di garanzia"
-                className="w-20 h-auto md:w-24 mx-auto mb-3"
+                className="w-16 h-auto md:w-20 mx-auto mb-2"
                 loading="eager"
               />
-              <p className="text-xs text-white/80 text-center mb-2">
+              <p className="text-xs text-white/80 text-center mb-1">
                 *Per gli interventi contro la risalita capillare
               </p>
-              <h2 className="text-xl md:text-2xl font-bold text-white mb-4 text-center">
+              <h2 className="text-lg md:text-xl font-bold text-white mb-3 text-center">
                 Richiedi una diagnosi gratuita
               </h2>
-            <form onSubmit={handleSubmit} className="space-y-3 formulario">
+            <form onSubmit={handleSubmit} className="space-y-2 formulario">
               <Input
                 placeholder="Nome"
                 value={formData.nome}
@@ -152,11 +152,11 @@ export const HeroSection = () => {
                 RICHIEDI DIAGNOSI GRATUITA
               </Button>
               
-              <div className="flex justify-center mt-4">
+              <div className="flex justify-center mt-3">
                 <img 
                   src={dal1954}
                   alt="Dal 1954"
-                  className="w-32 h-32 md:w-40 md:h-40"
+                  className="w-24 h-24 md:w-32 md:h-32"
                   loading="lazy"
                 />
               </div>
