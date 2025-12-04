@@ -1,33 +1,21 @@
 import logoEuropa from "@/assets/logo-europa.png";
-import dal1954 from "@/assets/dal-1954-new.png";
+import dal1954 from "@/assets/dal_1954-removebg-preview.png";
 import anni70 from "@/assets/70-anni.png";
+import garanzia30Anni from "@/assets/30-anni-garanzia.png";
 
 export const Footer = () => {
   return (
-    <footer className="bg-black text-white py-8 relative overflow-hidden">
+    <footer className="bg-black text-white py-8 relative overflow-hidden" style={{
+      backgroundImage: 'linear-gradient(90deg, #000000 0%, #1a237e 25%, #000000 50%, #1a237e 75%, #000000 100%)',
+    }}>
       <div 
-        className="absolute inset-0 opacity-30"
+        className="absolute inset-0 opacity-20"
         style={{
           backgroundImage: 'linear-gradient(to bottom, transparent 0%, #000000 100%)',
         }}
       />
       <div className="max-w-7xl mx-auto px-4 relative z-10">
         <div className="flex flex-col md:flex-row items-center justify-center gap-6 md:gap-8 mb-6">
-          <img 
-            src={anni70}
-            alt="70 anni di esperienza"
-            className="h-20 w-auto"
-          />
-          <img 
-            src={logoEuropa}
-            alt="Logo Europa"
-            className="h-20 w-auto"
-          />
-          <img 
-            src={dal1954}
-            alt="Dal 1954"
-            className="h-20 w-auto"
-          />
           <img 
             src="https://cdn.lugc.link/40a70400-be18-4448-95b1-9817e34766eb/-/preview/129x133/-/format/auto/"
             alt="Certificazione"
@@ -42,6 +30,40 @@ export const Footer = () => {
             height="100"
             className="h-16 w-auto"
           />
+          <div style={{
+            backgroundColor: 'white',
+            border: '3px solid #FFC000',
+            borderRadius: '12px',
+            padding: '12px',
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'center',
+            gap: '16px',
+            flexWrap: 'wrap',
+          }}>
+            <img 
+              src={anni70}
+              alt="70 anni di esperienza"
+              className="h-20 w-auto"
+            />
+            <img 
+              src={garanzia30Anni}
+              alt="30 anni di garanzia"
+              className="h-20 w-auto"
+            />
+            <img 
+              src={logoEuropa}
+              alt="Logo Europa"
+              className="h-20 w-auto"
+            />
+            <img 
+              src={dal1954}
+              alt="Dal 1954"
+              className="h-20 w-auto"
+            />
+          </div>
+          
+          
         </div>
         
         <div className="text-center text-sm">

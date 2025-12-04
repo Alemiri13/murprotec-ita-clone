@@ -150,7 +150,7 @@ export const HeroSection = () => {
                 type="submit" 
                 className="w-full font-bold text-sm md:text-base py-3 md:py-4 rounded-full border-none bg-accent text-accent-foreground hover:bg-accent/90"
               >
-                RICHIEDI DIAGNOSI GRATUITA
+                RICHIEDI UNA DIAGNOSI TECNICA
               </Button>
               
               <div className="flex justify-center mt-6" style={{ marginTop: '1rem' }}>

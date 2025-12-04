@@ -103,7 +103,7 @@ export const HumidityTypes = () => {
             onClick={scrollToForm}
             className="bg-buttonYellow text-black font-bold text-lg px-12 py-4 rounded-full transition-transform hover:scale-105 shadow-[inset_0_2px_4px_rgba(0,0,0,0.2)]"
           >
-            RICHIEDI DIAGNOSI GRATUITA
+            RICHIEDI UNA DIAGNOSI TECNICA
           </button>
         </div>
       </div>
