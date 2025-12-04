@@ -44,11 +44,11 @@ export const HeroSection = () => {
   };
 
   return (
-    <section className="relative overflow-hidden">
+    <section className="relative overflow-hidden h-[620px]">
       <img 
         src={heroBackground}
         alt="Famiglia felice in casa"
-        className="w-full h-auto block"
+        className="absolute inset-0 w-full h-full object-cover"
         loading="eager"
       />
       <div className="absolute inset-0 flex items-center justify-end">
