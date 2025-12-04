@@ -44,16 +44,19 @@ export const HeroSection = () => {
   };
 
   return (
-    <section className="relative overflow-hidden h-[620px]">
-      <img 
-        src={heroBackground}
-        alt="Famiglia felice in casa"
-        className="absolute inset-0 w-full h-full object-cover"
-        loading="eager"
+    <section className="relative overflow-hidden py-6 md:py-8">
+      <div 
+        className="absolute inset-0"
+        style={{
+          backgroundImage: `url(${heroBackground})`,
+          backgroundSize: 'cover',
+          backgroundPosition: 'center',
+        }}
       />
-      <div className="absolute inset-0 flex items-center justify-end">
-        <div className="max-w-7xl w-full mx-auto px-4 flex justify-end">
-          <div className="w-full max-w-sm animate-slide-in-bottom mr-4 md:mr-8">
+      
+      <div className="max-w-7xl mx-auto px-4 relative z-10 flex items-center justify-end">
+        <div className="flex justify-end items-center w-full">
+          <div className="w-full max-w-sm animate-slide-in-bottom mr-0 md:mr-0">
             <div 
               className="rounded-xl p-5 md:p-6 shadow-2xl"
               style={{
