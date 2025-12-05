@@ -4,7 +4,7 @@ export const HeroFeatures = () => {
   return (
     <section className="py-12 bg-background">
       <div className="max-w-7xl mx-auto px-4">
-        <h2 className="text-2xl md:text-3xl font-bold text-center mb-16 text-titleYellow uppercase tracking-wider leading-tight animate-fade-in" style={{ textShadow: '0 1px 2px rgba(0, 0, 0, 0.06)' }}>
+        <h2 className="text-2xl md:text-3xl font-bold text-center mb-8 text-titleYellow uppercase tracking-wider leading-tight animate-fade-in" style={{ textShadow: '0 1px 2px rgba(0, 0, 0, 0.06)' }}>
           Trattamenti definitivi contro l'umidità
         </h2>
         
