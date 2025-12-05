@@ -15,21 +15,23 @@ export const Footer = () => {
         }}
       />
       <div className="max-w-7xl mx-auto px-4 relative z-10">
-        <div className="flex flex-col md:flex-row items-center justify-center gap-6 md:gap-8 mb-6">
-          <img 
-            src="https://cdn.lugc.link/40a70400-be18-4448-95b1-9817e34766eb/-/preview/129x133/-/format/auto/"
-            alt="Certificazione"
-            width="129"
-            height="133"
-            className="h-20 w-auto"
-          />
-          <img 
-            src="https://cdn.lugc.link/fb0e5a47-e12b-4769-aa9a-7dae8717a30f/-/preview/289x100/-/format/auto/"
-            alt="Certificazioni"
-            width="289"
-            height="100"
-            className="h-16 w-auto"
-          />
+        <div className="flex flex-col md:flex-row items-center justify-center gap-6 md:gap-6 lg:gap-8 mb-6">
+          <div className="flex items-center justify-center gap-4">
+            <img 
+              src="https://cdn.lugc.link/40a70400-be18-4448-95b1-9817e34766eb/-/preview/129x133/-/format/auto/"
+              alt="Certificazione"
+              width="129"
+              height="133"
+              className="h-12 md:h-14 lg:h-20 w-auto"
+            />
+            <img 
+              src="https://cdn.lugc.link/fb0e5a47-e12b-4769-aa9a-7dae8717a30f/-/preview/289x100/-/format/auto/"
+              alt="Certificazioni"
+              width="289"
+              height="100"
+              className="h-10 md:h-12 lg:h-16 w-auto"
+            />
+          </div>
           <div style={{
             backgroundColor: 'white',
             border: '3px solid #FFC000',
@@ -44,22 +46,22 @@ export const Footer = () => {
             <img 
               src={anni70}
               alt="70 anni di esperienza"
-              className="h-20 w-auto"
+              className="h-12 md:h-14 lg:h-20 w-auto"
             />
             <img 
               src={garanzia30Anni}
               alt="30 anni di garanzia"
-              className="h-20 w-auto"
+              className="h-12 md:h-14 lg:h-20 w-auto"
             />
             <img 
               src={logoEuropa}
               alt="Logo Europa"
-              className="h-20 w-auto"
+              className="h-12 md:h-14 lg:h-20 w-auto"
             />
             <img 
               src={dal1954}
               alt="Dal 1954"
-              className="h-20 w-auto"
+              className="h-12 md:h-14 lg:h-20 w-auto"
             />
           </div>
           

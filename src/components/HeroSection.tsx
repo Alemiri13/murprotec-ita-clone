@@ -46,7 +46,7 @@ export const HeroSection = () => {
   };
 
   return (
-    <section className="relative overflow-hidden pt-0 pb-10 md:pb-12">
+    <section className="relative overflow-hidden pt-0 pb-10 md:pb-12 lg:pb-16">
       <div 
         className="absolute inset-0"
         style={{
@@ -58,9 +58,9 @@ export const HeroSection = () => {
         }}
       />
       
-      <div className="max-w-7xl mx-auto px-4 relative z-10 flex flex-col md:flex-row items-center justify-end gap-8 mt-4 md:mt-12">
+      <div className="max-w-7xl mx-auto px-4 relative z-10 flex flex-col md:flex-row items-center justify-end gap-8 mt-4 md:mt-12 lg:mt-16">
         {/* Left side - Promo box */}
-        <div className="w-full md:hidden order-1 mb-6">
+        <div className="w-full md:hidden lg:hidden order-1 mb-6">
           <div style={{
             background: 'linear-gradient(to bottom, rgba(38, 42, 94, 0.85) 0%, rgba(0, 0, 0, 0.85) 100%)',
             borderRadius: '12px',
@@ -140,6 +140,8 @@ export const HeroSection = () => {
                 justifyContent: 'center',
                 minHeight: '80px',
                 textAlign: 'center',
+                border: '3px solid #FFC000',
+                boxShadow: '0 0 12px rgba(255, 192, 0, 0.3)',
               }}>
                 <img 
                   src={garanzia30Anni}
@@ -151,13 +153,13 @@ export const HeroSection = () => {
           </div>
         </div>
         
-        {/* Desktop - Left side - Promo box */}
-        <div className="hidden md:block absolute -left-16 top-8 w-96" style={{
+        {/* Tablet/Desktop - Left side - Promo box */}
+        <div className="hidden md:block absolute -left-16 top-8 w-80 lg:w-96" style={{
           background: 'linear-gradient(to bottom, rgba(38, 42, 94, 0.85) 0%, rgba(0, 0, 0, 0.85) 100%)',
           borderRadius: '12px',
           padding: '32px 24px',
         }}>
-          <h3 className="text-2xl font-bold text-white mb-4 leading-tight">
+          <h3 className="text-xl lg:text-2xl font-bold text-white mb-4 leading-tight">
             Approfitta dello<br /><span style={{ color: '#FFC000' }}>sconto del 15%</span> in caso<br />di conferma ordine in<br />prima visita
           </h3>
           <div className="space-y-2 mb-8">
@@ -244,9 +246,9 @@ export const HeroSection = () => {
         </div>
         
         <div className="flex justify-center md:justify-end items-center w-full order-2 md:order-none">
-          <div className="w-full max-w-xs md:max-w-xs animate-slide-in-bottom ml-0 md:ml-20" style={{ filter: 'drop-shadow(0 10px 20px rgba(255, 193, 7, 0.2))' }}>
+          <div className="w-full max-w-xs md:max-w-sm lg:max-w-xs animate-slide-in-bottom ml-0 md:ml-12 lg:ml-20" style={{ filter: 'drop-shadow(0 10px 20px rgba(255, 193, 7, 0.2))' }}>
             <div
-              className="rounded-xl p-4 md:p-4 shadow-2xl"
+              className="rounded-xl p-4 md:p-3 lg:p-4 shadow-2xl"
               style={{
                 background: 'linear-gradient(to bottom, #262A5E 0%, #000000 100%)'
               }}
@@ -260,7 +262,7 @@ export const HeroSection = () => {
               <p className="text-xs text-white/80 text-center mb-1">
                 *Per gli interventi contro la risalita capillare
               </p>
-              <h2 className="text-base md:text-lg font-bold text-white mb-2 text-center">
+              <h2 className="text-base md:text-sm lg:text-lg font-bold text-white mb-2 text-center">
                 Richiedi una diagnosi gratuita
               </h2>
             <form onSubmit={handleSubmit} className="space-y-1.5 formulario">
@@ -335,7 +337,7 @@ export const HeroSection = () => {
               <input type="hidden" name="comentarios" value="" />
               <Button 
                 type="submit" 
-                className="w-full font-bold text-sm md:text-base py-3 md:py-4 rounded-full border-none bg-accent text-accent-foreground hover:bg-accent/90"
+                className="w-full font-bold text-sm md:text-xs lg:text-base py-3 md:py-2 lg:py-4 rounded-full border-none bg-accent text-accent-foreground hover:bg-accent/90"
               >
                 RICHIEDI UNA DIAGNOSI TECNICA
               </Button>
@@ -344,7 +346,7 @@ export const HeroSection = () => {
                 <img 
                   src={dal1954}
                   alt="Dal 1954"
-                  className="w-16 h-16 md:w-20 md:h-20 rounded-lg"
+                  className="w-16 h-16 md:w-16 md:h-16 lg:w-20 lg:h-20 rounded-lg"
                   style={{
                     border: '3px solid',
                     borderColor: '#FFC000',
