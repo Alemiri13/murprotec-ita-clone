@@ -62,37 +62,31 @@ export const HeroSection = () => {
         {/* Left side - Promo box */}
         <div className="w-full md:hidden order-1 mb-6">
           <div style={{
-            background: 'rgba(26, 58, 112, 0.7)',
+            background: 'linear-gradient(to bottom, rgba(38, 42, 94, 0.85) 0%, rgba(0, 0, 0, 0.85) 100%)',
             borderRadius: '12px',
             padding: '24px 16px',
           }}>
             <h3 className="text-xl font-bold text-white mb-3 leading-tight">
-              Approfitta dello<br /><span style={{ color: '#FFC000' }}>sconto</span> del <span style={{ color: '#FFC000' }}>15%</span> in caso<br />di conferma ordine in<br />prima visita
+              Approfitta dello<br /><span style={{ color: '#FFC000' }}>sconto del 15%</span> in caso<br />di conferma ordine in<br />prima visita
             </h3>
-            <p className="text-white mb-4 text-sm font-semibold leading-relaxed">
-              Oppure paghi con <span style={{ borderBottom: '3px solid #FFC000', paddingBottom: '2px' }}>finanziamento</span> a<br />partire dal 2026.
-            </p>
             <div className="space-y-2 mb-6">
               <div className="flex items-start gap-2">
                 <div className="bg-white rounded-full p-1 flex-shrink-0 mt-0.5">
                   <Check className="w-4 h-4 text-blue-600" />
                 </div>
-                <p className="text-white font-semibold text-sm">Diagnosi <span className="font-bold">in omaggio e senza impegno</span></p>
+                <p className="text-white font-semibold text-sm">Diagnosi in omaggio e senza impegno</p>
               </div>
               <div className="flex items-start gap-2">
                 <div className="bg-white rounded-full p-1 flex-shrink-0 mt-0.5">
                   <Check className="w-4 h-4 text-blue-600" />
                 </div>
-                <p className="text-white font-semibold text-sm">Costi <span className="font-bold">chiari e dettagliati</span></p>
+                <p className="text-white font-semibold text-sm">Costi chiari e dettagliati</p>
               </div>
               <div className="flex items-start gap-2">
-                <div className="bg-white rounded-full p-1 flex-shrink-0">
+                <div className="bg-white rounded-full p-1 flex-shrink-0 mt-0.5">
                   <Check className="w-4 h-4 text-blue-600" />
                 </div>
-                <div>
-                  <p className="text-white font-semibold text-sm">Agibilità della casa garantita</p>
-                  <p className="text-white text-xs">durante lo svolgimento dei lavori</p>
-                </div>
+                <p className="text-white font-semibold text-sm">30 Anni di Garanzia</p>
               </div>
             </div>
             
@@ -101,20 +95,21 @@ export const HeroSection = () => {
               <div style={{
                 background: 'white',
                 borderRadius: '8px',
-                padding: '8px 6px',
+                padding: '8px 6px 8px 10px',
                 display: 'flex',
                 flexDirection: 'column',
                 alignItems: 'center',
                 justifyContent: 'center',
-                minHeight: '80px',
+                minHeight: '65px',
                 textAlign: 'center',
+                border: '3px solid #FFC000',
+                boxShadow: '0 0 12px rgba(255, 192, 0, 0.3)',
               }}>
                 <img 
                   src={logoEuropa}
                   alt="Logo Europa"
-                  className="h-8 w-auto mb-1"
+                  className="h-12 w-auto"
                 />
-                <p className="text-xs font-semibold text-gray-800">IN EUROPA</p>
               </div>
               <div style={{
                 background: 'white',
@@ -124,15 +119,16 @@ export const HeroSection = () => {
                 flexDirection: 'column',
                 alignItems: 'center',
                 justifyContent: 'center',
-                minHeight: '80px',
+                minHeight: '65px',
                 textAlign: 'center',
+                border: '3px solid #FFC000',
+                boxShadow: '0 0 12px rgba(255, 192, 0, 0.3)',
               }}>
                 <img 
                   src={anni70}
                   alt="70 anni di esperienza"
-                  className="h-8 w-auto mb-1"
+                  className="h-12 w-auto"
                 />
-                <p className="text-xs font-semibold text-gray-800">70 anni</p>
               </div>
               <div style={{
                 background: 'white',
@@ -148,9 +144,8 @@ export const HeroSection = () => {
                 <img 
                   src={garanzia30Anni}
                   alt="30 anni di garanzia"
-                  className="h-8 w-auto mb-1"
+                  className="h-16 w-auto"
                 />
-                <p className="text-xs font-semibold text-gray-800">30 anni</p>
               </div>
             </div>
           </div>
@@ -158,37 +153,31 @@ export const HeroSection = () => {
         
         {/* Desktop - Left side - Promo box */}
         <div className="hidden md:block absolute -left-16 top-8 w-96" style={{
-          background: 'rgba(26, 58, 112, 0.7)',
+          background: 'linear-gradient(to bottom, rgba(38, 42, 94, 0.85) 0%, rgba(0, 0, 0, 0.85) 100%)',
           borderRadius: '12px',
           padding: '32px 24px',
         }}>
           <h3 className="text-2xl font-bold text-white mb-4 leading-tight">
-            Approfitta dello<br /><span style={{ color: '#FFC000' }}>sconto</span> del <span style={{ color: '#FFC000', fontSize: '1.4em' }}>15%</span> in caso<br />di conferma ordine in<br />prima visita
+            Approfitta dello<br /><span style={{ color: '#FFC000' }}>sconto del 15%</span> in caso<br />di conferma ordine in<br />prima visita
           </h3>
-          <p className="text-white mb-6 text-base font-semibold leading-relaxed">
-            Oppure paghi con <span style={{ borderBottom: '3px solid #FFC000', paddingBottom: '2px' }}>finanziamento</span> a<br />partire dal 2026.
-          </p>
           <div className="space-y-2 mb-8">
             <div className="flex items-start gap-2">
               <div className="bg-white rounded-full p-1 flex-shrink-0 mt-0.5">
                 <Check className="w-4 h-4 text-blue-600" />
               </div>
-              <p className="text-white font-semibold text-sm">Diagnosi <span className="font-bold">in omaggio e senza impegno</span></p>
+              <p className="text-white font-semibold text-sm">Diagnosi in omaggio e senza impegno</p>
             </div>
             <div className="flex items-start gap-2">
               <div className="bg-white rounded-full p-1 flex-shrink-0 mt-0.5">
                 <Check className="w-4 h-4 text-blue-600" />
               </div>
-              <p className="text-white font-semibold text-sm">Costi <span className="font-bold">chiari e dettagliati</span></p>
+              <p className="text-white font-semibold text-sm">Costi chiari e dettagliati</p>
             </div>
             <div className="flex items-start gap-2">
-              <div className="bg-white rounded-full p-1 flex-shrink-0">
+              <div className="bg-white rounded-full p-1 flex-shrink-0 mt-0.5">
                 <Check className="w-4 h-4 text-blue-600" />
               </div>
-              <div>
-                <p className="text-white font-semibold text-sm">Agibilità della casa garantita</p>
-                <p className="text-white text-xs">durante lo svolgimento dei lavori</p>
-              </div>
+              <p className="text-white font-semibold text-sm">Agibilità della casa garantita durante lo svolgimento dei lavori</p>
             </div>
           </div>
           
@@ -197,20 +186,21 @@ export const HeroSection = () => {
             <div style={{
               background: 'white',
               borderRadius: '8px',
-              padding: '12px 8px',
+              padding: '12px 8px 12px 14px',
               display: 'flex',
               flexDirection: 'column',
               alignItems: 'center',
               justifyContent: 'center',
-              minHeight: '100px',
+              minHeight: '85px',
               textAlign: 'center',
+              border: '3px solid #FFC000',
+              boxShadow: '0 0 12px rgba(255, 192, 0, 0.3)',
             }}>
               <img 
                 src={logoEuropa}
                 alt="Logo Europa"
-                className="h-10 w-auto mb-1"
+                className="h-16 w-auto"
               />
-              <p className="text-xs font-semibold text-gray-800">IN EUROPA<br />Presente in 7<br />Paesi UE</p>
             </div>
             <div style={{
               background: 'white',
@@ -220,15 +210,16 @@ export const HeroSection = () => {
               flexDirection: 'column',
               alignItems: 'center',
               justifyContent: 'center',
-              minHeight: '100px',
+              minHeight: '90px',
               textAlign: 'center',
+              border: '3px solid #FFC000',
+              boxShadow: '0 0 12px rgba(255, 192, 0, 0.3)',
             }}>
               <img 
                 src={anni70}
                 alt="70 anni di esperienza"
-                className="h-10 w-auto mb-1"
+                className="h-16 w-auto"
               />
-              <p className="text-xs font-semibold text-gray-800">70 anni di<br />esperienza</p>
             </div>
             <div style={{
               background: 'white',
@@ -238,15 +229,16 @@ export const HeroSection = () => {
               flexDirection: 'column',
               alignItems: 'center',
               justifyContent: 'center',
-              minHeight: '100px',
+              minHeight: '90px',
               textAlign: 'center',
+              border: '3px solid #FFC000',
+              boxShadow: '0 0 12px rgba(255, 192, 0, 0.3)',
             }}>
               <img 
                 src={garanzia30Anni}
                 alt="30 anni di garanzia"
-                className="h-12 w-auto mb-2"
+                className="h-20 w-auto"
               />
-              <p className="text-xs font-semibold text-gray-800">Garanzie reali<br />fino a 30 anni</p>
             </div>
           </div>
         </div>
@@ -262,7 +254,7 @@ export const HeroSection = () => {
               <img 
                 src={garanzia30Anni}
                 alt="30 anni di garanzia"
-                className="w-12 h-auto md:w-16 mx-auto mb-1 -mt-4"
+                className="w-13h-auto md:w-20 mx-auto mb-1 -mt-4"
                 loading="eager"
               />
               <p className="text-xs text-white/80 text-center mb-1">
