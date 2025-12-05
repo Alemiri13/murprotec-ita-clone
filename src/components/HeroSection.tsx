@@ -7,6 +7,8 @@ import { Check } from "lucide-react";
 import heroBackground from "@/assets/hero5.png";
 import garanzia30Anni from "@/assets/30-anni-garanzia.png";
 import dal1954 from "@/assets/dal-1954-new.png";
+import anni70 from "@/assets/70-anni.png";
+import logoEuropa from "@/assets/logo-europa.png";
 
 export const HeroSection = () => {
   const { toast } = useToast();
@@ -52,12 +54,205 @@ export const HeroSection = () => {
           backgroundSize: 'cover',
           backgroundPosition: 'center',
           backgroundRepeat: 'no-repeat',
+          backgroundAttachment: 'fixed',
         }}
       />
       
-      <div className="max-w-7xl mx-auto px-4 relative z-10 flex items-center justify-end mt-8 md:mt-12">
-        <div className="flex justify-end items-center w-full">
-          <div className="w-full max-w-xs animate-slide-in-bottom ml-20" style={{ filter: 'drop-shadow(0 10px 20px rgba(255, 193, 7, 0.2))' }}>
+      <div className="max-w-7xl mx-auto px-4 relative z-10 flex flex-col md:flex-row items-center justify-end gap-8 mt-4 md:mt-12">
+        {/* Left side - Promo box */}
+        <div className="w-full md:hidden order-1 mb-6">
+          <div style={{
+            background: 'rgba(26, 58, 112, 0.7)',
+            borderRadius: '12px',
+            padding: '24px 16px',
+          }}>
+            <h3 className="text-xl font-bold text-white mb-3 leading-tight">
+              Approfitta dello<br /><span style={{ color: '#FFC000' }}>sconto</span> del <span style={{ color: '#FFC000' }}>15%</span> in caso<br />di conferma ordine in<br />prima visita
+            </h3>
+            <p className="text-white mb-4 text-sm font-semibold leading-relaxed">
+              Oppure paghi con <span style={{ borderBottom: '3px solid #FFC000', paddingBottom: '2px' }}>finanziamento</span> a<br />partire dal 2026.
+            </p>
+            <div className="space-y-2 mb-6">
+              <div className="flex items-start gap-2">
+                <div className="bg-white rounded-full p-1 flex-shrink-0 mt-0.5">
+                  <Check className="w-4 h-4 text-blue-600" />
+                </div>
+                <p className="text-white font-semibold text-sm">Diagnosi <span className="font-bold">in omaggio e senza impegno</span></p>
+              </div>
+              <div className="flex items-start gap-2">
+                <div className="bg-white rounded-full p-1 flex-shrink-0 mt-0.5">
+                  <Check className="w-4 h-4 text-blue-600" />
+                </div>
+                <p className="text-white font-semibold text-sm">Costi <span className="font-bold">chiari e dettagliati</span></p>
+              </div>
+              <div className="flex items-start gap-2">
+                <div className="bg-white rounded-full p-1 flex-shrink-0">
+                  <Check className="w-4 h-4 text-blue-600" />
+                </div>
+                <div>
+                  <p className="text-white font-semibold text-sm">Agibilità della casa garantita</p>
+                  <p className="text-white text-xs">durante lo svolgimento dei lavori</p>
+                </div>
+              </div>
+            </div>
+            
+            {/* Logos section mobile */}
+            <div className="grid grid-cols-3 gap-2">
+              <div style={{
+                background: 'white',
+                borderRadius: '8px',
+                padding: '8px 6px',
+                display: 'flex',
+                flexDirection: 'column',
+                alignItems: 'center',
+                justifyContent: 'center',
+                minHeight: '80px',
+                textAlign: 'center',
+              }}>
+                <img 
+                  src={logoEuropa}
+                  alt="Logo Europa"
+                  className="h-8 w-auto mb-1"
+                />
+                <p className="text-xs font-semibold text-gray-800">IN EUROPA</p>
+              </div>
+              <div style={{
+                background: 'white',
+                borderRadius: '8px',
+                padding: '8px 6px',
+                display: 'flex',
+                flexDirection: 'column',
+                alignItems: 'center',
+                justifyContent: 'center',
+                minHeight: '80px',
+                textAlign: 'center',
+              }}>
+                <img 
+                  src={anni70}
+                  alt="70 anni di esperienza"
+                  className="h-8 w-auto mb-1"
+                />
+                <p className="text-xs font-semibold text-gray-800">70 anni</p>
+              </div>
+              <div style={{
+                background: 'white',
+                borderRadius: '8px',
+                padding: '8px 6px',
+                display: 'flex',
+                flexDirection: 'column',
+                alignItems: 'center',
+                justifyContent: 'center',
+                minHeight: '80px',
+                textAlign: 'center',
+              }}>
+                <img 
+                  src={garanzia30Anni}
+                  alt="30 anni di garanzia"
+                  className="h-8 w-auto mb-1"
+                />
+                <p className="text-xs font-semibold text-gray-800">30 anni</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        {/* Desktop - Left side - Promo box */}
+        <div className="hidden md:block absolute -left-16 top-8 w-96" style={{
+          background: 'rgba(26, 58, 112, 0.7)',
+          borderRadius: '12px',
+          padding: '32px 24px',
+        }}>
+          <h3 className="text-2xl font-bold text-white mb-4 leading-tight">
+            Approfitta dello<br /><span style={{ color: '#FFC000' }}>sconto</span> del <span style={{ color: '#FFC000', fontSize: '1.4em' }}>15%</span> in caso<br />di conferma ordine in<br />prima visita
+          </h3>
+          <p className="text-white mb-6 text-base font-semibold leading-relaxed">
+            Oppure paghi con <span style={{ borderBottom: '3px solid #FFC000', paddingBottom: '2px' }}>finanziamento</span> a<br />partire dal 2026.
+          </p>
+          <div className="space-y-2 mb-8">
+            <div className="flex items-start gap-2">
+              <div className="bg-white rounded-full p-1 flex-shrink-0 mt-0.5">
+                <Check className="w-4 h-4 text-blue-600" />
+              </div>
+              <p className="text-white font-semibold text-sm">Diagnosi <span className="font-bold">in omaggio e senza impegno</span></p>
+            </div>
+            <div className="flex items-start gap-2">
+              <div className="bg-white rounded-full p-1 flex-shrink-0 mt-0.5">
+                <Check className="w-4 h-4 text-blue-600" />
+              </div>
+              <p className="text-white font-semibold text-sm">Costi <span className="font-bold">chiari e dettagliati</span></p>
+            </div>
+            <div className="flex items-start gap-2">
+              <div className="bg-white rounded-full p-1 flex-shrink-0">
+                <Check className="w-4 h-4 text-blue-600" />
+              </div>
+              <div>
+                <p className="text-white font-semibold text-sm">Agibilità della casa garantita</p>
+                <p className="text-white text-xs">durante lo svolgimento dei lavori</p>
+              </div>
+            </div>
+          </div>
+          
+          {/* Logos section */}
+          <div className="grid grid-cols-3 gap-4">
+            <div style={{
+              background: 'white',
+              borderRadius: '8px',
+              padding: '12px 8px',
+              display: 'flex',
+              flexDirection: 'column',
+              alignItems: 'center',
+              justifyContent: 'center',
+              minHeight: '100px',
+              textAlign: 'center',
+            }}>
+              <img 
+                src={logoEuropa}
+                alt="Logo Europa"
+                className="h-10 w-auto mb-1"
+              />
+              <p className="text-xs font-semibold text-gray-800">IN EUROPA<br />Presente in 7<br />Paesi UE</p>
+            </div>
+            <div style={{
+              background: 'white',
+              borderRadius: '8px',
+              padding: '12px 8px',
+              display: 'flex',
+              flexDirection: 'column',
+              alignItems: 'center',
+              justifyContent: 'center',
+              minHeight: '100px',
+              textAlign: 'center',
+            }}>
+              <img 
+                src={anni70}
+                alt="70 anni di esperienza"
+                className="h-10 w-auto mb-1"
+              />
+              <p className="text-xs font-semibold text-gray-800">70 anni di<br />esperienza</p>
+            </div>
+            <div style={{
+              background: 'white',
+              borderRadius: '8px',
+              padding: '12px 8px',
+              display: 'flex',
+              flexDirection: 'column',
+              alignItems: 'center',
+              justifyContent: 'center',
+              minHeight: '100px',
+              textAlign: 'center',
+            }}>
+              <img 
+                src={garanzia30Anni}
+                alt="30 anni di garanzia"
+                className="h-12 w-auto mb-2"
+              />
+              <p className="text-xs font-semibold text-gray-800">Garanzie reali<br />fino a 30 anni</p>
+            </div>
+          </div>
+        </div>
+        
+        <div className="flex justify-center md:justify-end items-center w-full order-2 md:order-none">
+          <div className="w-full max-w-xs md:max-w-xs animate-slide-in-bottom ml-0 md:ml-20" style={{ filter: 'drop-shadow(0 10px 20px rgba(255, 193, 7, 0.2))' }}>
             <div
               className="rounded-xl p-4 md:p-4 shadow-2xl"
               style={{

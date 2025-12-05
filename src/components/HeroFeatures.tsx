@@ -45,7 +45,7 @@ export const HeroFeatures = () => {
 
           <div className="flex items-center">
             <p className="text-base font-bold">
-              "Grazie all’esperienza dei nostri tecnici e ad una diagnosi approfondita,, siamo in grado di risalire velocemente alla causa e proporti la soluzione più adeguata, in base alla gravità del danno e alla tipologia dell'immobile."
+              "Grazie all’esperienza dei nostri tecnici e ad una diagnosi approfondita, siamo in grado di risalire velocemente alla causa e proporti la soluzione più adeguata, in base alla gravità del danno e alla tipologia dell'immobile."
             </p>
           </div>
         </div>
