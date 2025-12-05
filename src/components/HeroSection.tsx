@@ -60,13 +60,15 @@ export const HeroSection = () => {
       
       <div className="max-w-7xl mx-auto px-3 sm:px-4 md:px-6 lg:px-8 relative z-10 flex flex-col lg:flex-row items-center justify-between gap-4 md:gap-6 lg:gap-8 mt-4 md:mt-12 lg:mt-16">
         {/* Left side - Promo box */}
-        <div className="w-full lg:hidden order-1 mb-4 md:mb-6 px-2 sm:px-0">
+        <div className="w-full lg:hidden order-1 mb-4 md:mb-6 px-2 sm:px-0 flex justify-center">
           <div style={{
             background: 'linear-gradient(to bottom, rgba(38, 42, 94, 0.85) 0%, rgba(0, 0, 0, 0.85) 100%)',
             borderRadius: '12px',
-            padding: '20px 16px sm:24px sm:20px md:28px md:24px',
+            padding: '24px 16px sm:28px sm:20px md:32px md:24px',
+            maxWidth: '340px',
+            width: '100%',
           }}>
-            <h3 className="text-center text-xl sm:text-2xl md:text-3xl font-bold text-white mb-3 md:mb-4 leading-tight">
+            <h3 className="text-center text-xl sm:text-2xl md:text-3xl font-bold text-white mb-3 md:mb-4 leading-tight pt-4 md:pt-6 pb-4 md:pb-6">
               Approfitta dello<br /><span style={{ color: '#FFC000' }}>sconto del 15%</span> in caso<br />di conferma ordine in<br />prima visita
             </h3>
             <div className="space-y-2 md:space-y-3 mb-4 md:mb-6 flex flex-col items-center">
@@ -91,7 +93,7 @@ export const HeroSection = () => {
             </div>
             
             {/* Logos section mobile */}
-            <div className="grid grid-cols-3 gap-1.5 md:gap-2 max-w-xs mx-auto">
+            <div className="grid grid-cols-3 gap-1.5 md:gap-2 max-w-xs mx-auto mt-6 md:mt-8 pb-4 md:pb-6">
               <div style={{
                 background: 'white',
                 borderRadius: '8px',
