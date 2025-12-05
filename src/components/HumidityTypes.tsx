@@ -53,7 +53,7 @@ export const HumidityTypes = () => {
   ];
 
   return (
-    <section className="py-12 bg-background">
+    <section className="py-4 bg-background">
       <div className="max-w-7xl mx-auto px-4">
         <h2 className="text-2xl md:text-3xl font-bold text-center mb-16 text-titleYellow uppercase tracking-wide leading-tight animate-fade-in">
           Tipologie di umidità
