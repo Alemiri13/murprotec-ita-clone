@@ -53,7 +53,7 @@ export const HumidityTypes = () => {
   ];
 
   return (
-    <section className="py-20 pb-6 bg-background">
+    <section className="py-12 bg-background">
       <div className="max-w-7xl mx-auto px-4">
         <h2 className="text-2xl md:text-3xl font-bold text-center mb-16 text-titleYellow uppercase tracking-wide leading-tight animate-fade-in">
           Tipologie di umidità
@@ -61,15 +61,22 @@ export const HumidityTypes = () => {
         
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12 justify-items-center">
           {humidityTypes.map((type, index) => (
-            <div key={index} className="flex flex-col max-w-[280px] animate-scale-in" style={{ animationDelay: `${index * 0.1}s` }}>
+            <div 
+              key={index} 
+              className="flex flex-col max-w-[280px] animate-scale-in rounded-xl overflow-hidden bg-white transition-all duration-300 hover:shadow-2xl" 
+              style={{ 
+                animationDelay: `${index * 0.1}s`,
+                boxShadow: '0 4px 6px rgba(0, 0, 0, 0.07), 0 10px 20px rgba(0, 0, 0, 0.1), inset 0 1px 0 rgba(255, 255, 255, 0.8)'
+              }}
+            >
               {/* Image with overlay quote box */}
-              <div className="relative mb-6 h-[420px]">
+              <div className="relative mb-0 h-[420px]">
                 <img 
                   src={type.image}
                   alt={type.title}
-                  className="w-full h-full object-cover rounded-lg"
+                  className="w-full h-full object-cover"
                 />
-                <div className={`absolute ${index === 1 || index === 3 ? 'bottom-4' : 'top-4'} left-3 right-3 bg-white border-4 border-buttonYellow p-3 shadow-lg`}>
+                <div className={`absolute ${index === 1 || index === 3 ? 'bottom-4' : 'top-4'} left-3 right-3 bg-white border-4 border-buttonYellow p-3 shadow-lg rounded-lg`}>
                   <div className="flex items-start gap-1.5">
                     <span className="text-buttonYellow text-2xl font-bold leading-none">"</span>
                     <p className="text-lg font-bold flex-1 leading-tight">
@@ -81,15 +88,15 @@ export const HumidityTypes = () => {
               </div>
               
               {/* Title and points */}
-              <div>
+              <div className="p-6 bg-white flex flex-col flex-1">
                 <h3 className="text-2xl font-bold mb-6 text-titleYellow uppercase tracking-wide">{type.title}</h3>
-                <div className="space-y-2">
+                <div className="space-y-3">
                   {type.points.map((point, i) => (
                     <div key={i} className="flex items-start gap-2">
                       <div className="bg-buttonYellow rounded-full p-1 flex-shrink-0 mt-0.5">
                         <Check className="w-4 h-4 text-white" />
                       </div>
-                      <p className="text-sm text-gray-700">{point}</p>
+                      <p className="text-sm text-gray-700 leading-relaxed">{point}</p>
                     </div>
                   ))}
                 </div>
