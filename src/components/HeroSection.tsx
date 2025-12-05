@@ -4,7 +4,7 @@ import { Input } from "@/components/ui/input";
 import { Checkbox } from "@/components/ui/checkbox";
 import { useToast } from "@/hooks/use-toast";
 import { Check } from "lucide-react";
-import heroBackground from "@/assets/hero5.png";
+import heroBackground from "@/assets/hero6.png";
 import garanzia30Anni from "@/assets/30-anni-garanzia.png";
 import dal1954 from "@/assets/dal-1954-new.png";
 import anni70 from "@/assets/70-anni.png";
