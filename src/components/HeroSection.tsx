@@ -58,95 +58,95 @@ export const HeroSection = () => {
         }}
       />
       
-      <div className="max-w-7xl mx-auto px-4 relative z-10 flex flex-col md:flex-row items-center justify-end gap-8 mt-4 md:mt-12 lg:mt-16">
+      <div className="max-w-7xl mx-auto px-3 sm:px-4 md:px-6 lg:px-8 relative z-10 flex flex-col lg:flex-row items-center justify-between gap-4 md:gap-6 lg:gap-8 mt-4 md:mt-12 lg:mt-16">
         {/* Left side - Promo box */}
-        <div className="w-full md:hidden lg:hidden order-1 mb-6">
+        <div className="w-full lg:hidden order-1 mb-4 md:mb-6 px-2 sm:px-0">
           <div style={{
             background: 'linear-gradient(to bottom, rgba(38, 42, 94, 0.85) 0%, rgba(0, 0, 0, 0.85) 100%)',
             borderRadius: '12px',
-            padding: '24px 16px',
+            padding: '20px 16px sm:24px sm:20px md:28px md:24px',
           }}>
-            <h3 className="text-xl font-bold text-white mb-3 leading-tight">
+            <h3 className="text-center text-xl sm:text-2xl md:text-3xl font-bold text-white mb-3 md:mb-4 leading-tight">
               Approfitta dello<br /><span style={{ color: '#FFC000' }}>sconto del 15%</span> in caso<br />di conferma ordine in<br />prima visita
             </h3>
-            <div className="space-y-2 mb-6">
-              <div className="flex items-start gap-2">
+            <div className="space-y-2 md:space-y-3 mb-4 md:mb-6 flex flex-col items-center">
+              <div className="flex items-start gap-2 w-64">
                 <div className="bg-white rounded-full p-1 flex-shrink-0 mt-0.5">
                   <Check className="w-4 h-4 text-blue-600" />
                 </div>
-                <p className="text-white font-semibold text-sm">Diagnosi in omaggio e senza impegno</p>
+                <p className="text-white font-semibold text-sm sm:text-base md:text-lg text-left">Diagnosi in omaggio e senza impegno</p>
               </div>
-              <div className="flex items-start gap-2">
+              <div className="flex items-start gap-2 w-64">
                 <div className="bg-white rounded-full p-1 flex-shrink-0 mt-0.5">
                   <Check className="w-4 h-4 text-blue-600" />
                 </div>
-                <p className="text-white font-semibold text-sm">Costi chiari e dettagliati</p>
+                <p className="text-white font-semibold text-sm sm:text-base md:text-lg text-left">Costi chiari e dettagliati</p>
               </div>
-              <div className="flex items-start gap-2">
+              <div className="flex items-start gap-2 w-64">
                 <div className="bg-white rounded-full p-1 flex-shrink-0 mt-0.5">
                   <Check className="w-4 h-4 text-blue-600" />
                 </div>
-                <p className="text-white font-semibold text-sm">30 Anni di Garanzia</p>
+                <p className="text-white font-semibold text-sm sm:text-base md:text-lg text-left">30 Anni di Garanzia</p>
               </div>
             </div>
             
             {/* Logos section mobile */}
-            <div className="grid grid-cols-3 gap-2">
+            <div className="grid grid-cols-3 gap-1.5 md:gap-2 max-w-xs mx-auto">
               <div style={{
                 background: 'white',
                 borderRadius: '8px',
-                padding: '8px 6px 8px 10px',
+                padding: '6px 4px',
                 display: 'flex',
                 flexDirection: 'column',
                 alignItems: 'center',
                 justifyContent: 'center',
-                minHeight: '65px',
+                minHeight: '50px',
                 textAlign: 'center',
-                border: '3px solid #FFC000',
-                boxShadow: '0 0 12px rgba(255, 192, 0, 0.3)',
+                border: '2px solid #FFC000',
+                boxShadow: '0 0 8px rgba(255, 192, 0, 0.3)',
               }}>
                 <img 
                   src={logoEuropa}
                   alt="Logo Europa"
-                  className="h-12 w-auto"
+                  className="h-8 w-auto"
                 />
               </div>
               <div style={{
                 background: 'white',
                 borderRadius: '8px',
-                padding: '8px 6px',
+                padding: '6px 4px',
                 display: 'flex',
                 flexDirection: 'column',
                 alignItems: 'center',
                 justifyContent: 'center',
-                minHeight: '65px',
+                minHeight: '50px',
                 textAlign: 'center',
-                border: '3px solid #FFC000',
-                boxShadow: '0 0 12px rgba(255, 192, 0, 0.3)',
+                border: '2px solid #FFC000',
+                boxShadow: '0 0 8px rgba(255, 192, 0, 0.3)',
               }}>
                 <img 
                   src={anni70}
                   alt="70 anni di esperienza"
-                  className="h-12 w-auto"
+                  className="h-8 w-auto"
                 />
               </div>
               <div style={{
                 background: 'white',
                 borderRadius: '8px',
-                padding: '8px 6px',
+                padding: '6px 4px',
                 display: 'flex',
                 flexDirection: 'column',
                 alignItems: 'center',
                 justifyContent: 'center',
-                minHeight: '80px',
+                minHeight: '60px',
                 textAlign: 'center',
-                border: '3px solid #FFC000',
-                boxShadow: '0 0 12px rgba(255, 192, 0, 0.3)',
+                border: '2px solid #FFC000',
+                boxShadow: '0 0 8px rgba(255, 192, 0, 0.3)',
               }}>
                 <img 
                   src={garanzia30Anni}
                   alt="30 anni di garanzia"
-                  className="h-16 w-auto"
+                  className="h-12 w-auto"
                 />
               </div>
             </div>
@@ -154,7 +154,7 @@ export const HeroSection = () => {
         </div>
         
         {/* Tablet/Desktop - Left side - Promo box */}
-        <div className="hidden md:block absolute -left-16 top-8 w-80 lg:w-96" style={{
+        <div className="hidden lg:block w-full lg:w-80 xl:w-96 flex-shrink-0" style={{
           background: 'linear-gradient(to bottom, rgba(38, 42, 94, 0.85) 0%, rgba(0, 0, 0, 0.85) 100%)',
           borderRadius: '12px',
           padding: '32px 24px',
@@ -162,7 +162,7 @@ export const HeroSection = () => {
           <h3 className="text-xl lg:text-2xl font-bold text-white mb-4 leading-tight">
             Approfitta dello<br /><span style={{ color: '#FFC000' }}>sconto del 15%</span> in caso<br />di conferma ordine in<br />prima visita
           </h3>
-          <div className="space-y-2 mb-8">
+          <div className="space-y-3 mb-8">
             <div className="flex items-start gap-2">
               <div className="bg-white rounded-full p-1 flex-shrink-0 mt-0.5">
                 <Check className="w-4 h-4 text-blue-600" />
@@ -245,10 +245,10 @@ export const HeroSection = () => {
           </div>
         </div>
         
-        <div className="flex justify-center md:justify-end items-center w-full order-2 md:order-none">
-          <div className="w-full max-w-xs md:max-w-sm lg:max-w-xs animate-slide-in-bottom ml-0 md:ml-12 lg:ml-20" style={{ filter: 'drop-shadow(0 10px 20px rgba(255, 193, 7, 0.2))' }}>
+        <div className="flex justify-center lg:justify-end items-center w-full lg:w-auto order-2 lg:order-none flex-1 lg:flex-none">
+          <div className="w-full max-w-xs sm:max-w-sm md:max-w-md lg:max-w-xs animate-slide-in-bottom" style={{ filter: 'drop-shadow(0 10px 20px rgba(255, 193, 7, 0.2))' }}>
             <div
-              className="rounded-xl p-4 md:p-3 lg:p-4 shadow-2xl"
+              className="rounded-xl p-3 sm:p-4 md:p-4 lg:p-4 shadow-2xl"
               style={{
                 background: 'linear-gradient(to bottom, #262A5E 0%, #000000 100%)'
               }}

@@ -1,0 +1,80 @@
+/* Hero Section Responsive Styles */
+
+.heroContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.promoBoxMobile {
+  width: 100%;
+  border-radius: 12px;
+  background: linear-gradient(to bottom, rgba(38, 42, 94, 0.85) 0%, rgba(0, 0, 0, 0.85) 100%);
+}
+
+.formContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  flex: 1;
+}
+
+/* Small devices (sm: 640px) */
+@media (min-width: 640px) {
+  .heroContainer {
+    gap: 1.5rem;
+  }
+
+  .promoBoxMobile {
+    padding: 24px 16px;
+  }
+}
+
+/* Medium devices (md: 768px) */
+@media (min-width: 768px) {
+  .heroContainer {
+    gap: 1.5rem;
+  }
+
+  .promoBoxMobile {
+    padding: 28px 20px;
+  }
+}
+
+/* Large devices (lg: 1024px) */
+@media (min-width: 1024px) {
+  .heroContainer {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+  }
+
+  .promoBoxMobile {
+    display: none;
+  }
+
+  .formContainer {
+    justify-content: flex-end;
+    flex: 0 0 auto;
+  }
+}
+
+/* Extra large devices (xl: 1280px) */
+@media (min-width: 1280px) {
+  .heroContainer {
+    gap: 2.5rem;
+  }
+}
+
+/* Ensure proper text sizing at different breakpoints */
+@media (max-width: 640px) {
+  .promoTitle {
+    font-size: 1.125rem;
+  }
+
+  .featureText {
+    font-size: 0.875rem;
+  }
+}
