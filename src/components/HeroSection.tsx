@@ -317,7 +317,7 @@ export const HeroSection = () => {
                 <label className="text-sm text-white">
                   Ho letto e accetto le{" "}
                   <a 
-                    href="https://www.murprotec.es/textos-legales/" 
+                    href="https://www.murprotec.it/privacy-policy/" 
                     target="_blank" 
                     rel="noopener noreferrer"
                     className="underline"
