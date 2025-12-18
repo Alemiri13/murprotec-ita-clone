@@ -68,16 +68,22 @@ export const Footer = () => {
           
         </div>
         
-        <div className="text-center text-sm"> 
+        <div className="text-center text-sm space-y-1"> 
+          <p>
+            Sede legale: Via Paleocapa 6, Milano 20121 | P.IVA 06412140961 | Capitale sociale: € 100.000,00
+          </p>
+          <p>
+            N. REA: MI-1891490
+          </p>
           <p>
             Murprotec Italia © 2025 |{" "}
             <a 
-              href="https://www.murprotec.es/aviso-legal/" 
+              href="https://www.murprotec.it/privacy-policy/" 
               target="_blank" 
               rel="noopener noreferrer"
               className="underline hover:no-underline"
             >
-              Avviso legale
+              Privacy Policy
             </a>
           </p>
         </div>
