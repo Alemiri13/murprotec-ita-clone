@@ -1,73 +1,67 @@
-# Welcome to your Lovable project
+# Murprotec Italia Clone
 
-## Project info
+Documentazione tecnica e funzionale del progetto **Murprotec Clone**, una piattaforma web ispirata al modello Murprotec per la gestione, presentazione e qualificazione di servizi legati all’umidità e al risanamento edilizio.
 
-**URL**: https://lovable.dev/projects/ed1c7441-5767-4fe7-944d-adea41137267
+---
 
-## How can I edit this code?
+## 📌 Panoramica del progetto
 
-There are several ways of editing your application..
+**Murprotec Clone** è un progetto web pensato per replicare e adattare le funzionalità chiave di un sito corporate orientato alla **lead generation**, alla **presentazione dei servizi** e alla **conversione degli utenti** tramite form e flussi automatizzati.
 
-**Use Lovable**
+Il progetto è stato sviluppato con l’obiettivo di:
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/ed1c7441-5767-4fe7-944d-adea41137267) and start prompting.
+* offrire una struttura modulare e facilmente manutenibile;
+* garantire buone performance e SEO;
+* consentire personalizzazioni rapide per diversi contesti aziendali.
 
-Changes made via Lovable will be committed automatically to this repo.
+---
 
-**Use your preferred IDE**
+## 🧱 Funzionalità principali
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+* Landing page informative sui servizi
+* Sezioni educative (problemi, cause, soluzioni)
+* Form di contatto / richiesta sopralluogo
+* Struttura SEO-oriented
+* Layout responsive (desktop / tablet / mobile)
+* Codice facilmente estendibile
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+---
 
-Follow these steps:
+## 🛠️ Stack tecnologico
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+Il progetto è realizzato utilizzando uno stack moderno orientato a performance, modularità e scalabilità.
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+* **Build tool**: Vite.js
+* **Framework frontend**: React
+* **Framework full-stack / routing**: Next.js
+* **Styling**: Tailwind CSS
+* **Linguaggio**: JavaScript / TypeScript *(se applicabile)*
+* **Versionamento**: Git + GitHub
+* **CI/CD**: GitHub Actions *(se configurato)*
+* **Hosting**: Vercel / Netlify / GitHub Pages *(a seconda dell’ambiente)*
 
-# Step 3: Install the necessary dependencies.
-npm i
+Questo stack consente uno sviluppo rapido, un’ottima esperienza developer e un’elevata ottimizzazione lato performance e SEO.
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
+---
 
-**Edit a file directly in GitHub**
+## 🔐 Gestione accessi e permessi
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+* Il progetto è versionato tramite GitHub
+* I permessi di accesso sono gestiti a livello di organizzazione e repository
+* Le modifiche al branch principale possono essere protette tramite PR
 
-**Use GitHub Codespaces**
+---
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+## 🌍 SEO e performance
 
-## What technologies are used for this project?
+Il progetto è strutturato per:
 
-This project is built with:
+* semantica HTML corretta
+* caricamento ottimizzato delle risorse
+* compatibilità con strumenti di analisi SEO
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+Eventuali ottimizzazioni avanzate (lazy loading, code splitting, ecc.) possono essere introdotte progressivamente.
 
-## How can I deploy this project?
+---
 
-Simply open [Lovable](https://lovable.dev/projects/ed1c7441-5767-4fe7-944d-adea41137267) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+*Documentazione in continuo aggiornamento.*
