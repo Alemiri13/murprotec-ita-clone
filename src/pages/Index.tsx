@@ -45,8 +45,8 @@ const Index = () => {
         <HeroFeatures />
         <HumidityTypes />
         <Benefits />
-        <Testimonials />
         <VideoTestimonials />
+        <Testimonials />
         <CTASection />
       </main>
       <Footer />
