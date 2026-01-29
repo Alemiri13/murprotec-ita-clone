@@ -4,7 +4,7 @@ import { Input } from "@/components/ui/input";
 import { Checkbox } from "@/components/ui/checkbox";
 import { useToast } from "@/hooks/use-toast";
 import { Check } from "lucide-react";
-import heroBackground from "@/assets/hero6.png";
+import heroBackground from "@/assets/hero-murprotec.jpg";
 import garanzia30Anni from "@/assets/30-anni-garanzia.png";
 import dal1954 from "@/assets/dal-1954-new.png";
 import anni70 from "@/assets/70-anni.png";
@@ -46,17 +46,18 @@ export const HeroSection = () => {
   };
 
   return (
-    <section className="relative overflow-hidden pt-0 pb-10 md:pb-12 lg:pb-16">
+    <section className="relative overflow-hidden pt-0 pb-10 md:pb-12 lg:pb-16 min-h-[600px] md:min-h-[650px] lg:min-h-[700px]">
+      {/* Background image with responsive positioning */}
       <div 
-        className="absolute inset-0"
+        className="absolute inset-0 bg-no-repeat"
         style={{
           backgroundImage: `url(${heroBackground})`,
           backgroundSize: 'cover',
-          backgroundPosition: 'center',
-          backgroundRepeat: 'no-repeat',
-          backgroundAttachment: 'fixed',
+          backgroundPosition: 'center center',
         }}
       />
+      {/* Overlay for better text readability */}
+      <div className="absolute inset-0 bg-gradient-to-r from-black/40 via-transparent to-black/60 md:from-black/30 md:via-transparent md:to-black/50" />
       
       <div className="max-w-7xl mx-auto px-3 sm:px-4 md:px-6 lg:px-8 relative z-10 flex flex-col lg:flex-row items-center justify-between gap-4 md:gap-6 lg:gap-8 mt-4 md:mt-12 lg:mt-16">
         {/* Left side - Promo box */}
