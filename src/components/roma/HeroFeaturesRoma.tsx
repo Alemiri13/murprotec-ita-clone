@@ -8,7 +8,7 @@ export const HeroFeaturesRoma = () => {
           Trattamenti definitivi contro l'umidità
         </h2>
         <p className="text-gray-800 font-semibold text-center mb-6 md:mb-8 text-base md:text-lg">
-          Interveniamo a Roma e provincia per risolvere ogni problema di umidità
+          Operiamo a <span className="font-bold">Roma</span> per risolvere ogni problema di umidità
         </p>
         
         <div className="rounded-xl overflow-hidden bg-white p-6 md:p-12 transition-all duration-300 hover:shadow-2xl max-w-6xl mx-auto animate-slide-in-up" style={{ boxShadow: '0 4px 6px rgba(0, 0, 0, 0.07), 0 10px 20px rgba(0, 0, 0, 0.1), inset 0 1px 0 rgba(255, 255, 255, 0.8)' }}>
