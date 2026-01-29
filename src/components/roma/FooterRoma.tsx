@@ -68,16 +68,12 @@ export const FooterRoma = () => {
           
         </div>
 
-        {/* Area operativa Roma */}
-        <div className="text-center mb-4">
-          <p className="text-lg font-semibold text-buttonYellow">
-            Area operativa: Roma e provincia
-          </p>
-        </div>
-        
         <div className="text-center text-sm space-y-1"> 
           <p>
             Sede legale: Via Paleocapa 6, Milano 20121 | P.IVA 06412140961 | Capitale sociale: € 100.000,00
+          </p>
+          <p>
+            Area operativa: Roma
           </p>
           <p>
             N. REA: MI-1891490
