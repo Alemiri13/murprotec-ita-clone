@@ -3,6 +3,7 @@ import { Helmet } from "react-helmet-async";
 import { Header } from "@/components/Header";
 import { HeroSectionRoma } from "@/components/roma/HeroSectionRoma";
 import { HeroFeaturesRoma } from "@/components/roma/HeroFeaturesRoma";
+import { HealthWarning } from "@/components/HealthWarning";
 import { HumidityTypesRoma } from "@/components/roma/HumidityTypesRoma";
 import { BenefitsRoma } from "@/components/roma/BenefitsRoma";
 import { Testimonials } from "@/components/Testimonials";
@@ -98,6 +99,7 @@ const Roma = () => {
         <main>
           <HeroSectionRoma />
           <HeroFeaturesRoma />
+          <HealthWarning />
           <HumidityTypesRoma />
           <BenefitsRoma />
           <VideoTestimonialsRoma />
