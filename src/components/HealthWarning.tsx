@@ -6,9 +6,13 @@ export const HealthWarning = () => {
           Umidità e muffa: un pericolo per la salute
         </h2>
         
-        <p className="text-center text-muted-foreground text-lg leading-relaxed mb-10 animate-fade-in">
+        <p className="text-center text-foreground text-lg leading-relaxed mb-10 animate-fade-in">
           <strong>Umidità e muffa</strong> negli ambienti interni non sono solo un problema estetico, ma un{" "}
-          <strong>rischio concreto per la salute</strong>. Le spore presenti nell'aria possono causare{" "}
+          <span className="relative inline-block font-bold">
+            rischio concreto per la salute
+            <span className="absolute left-0 bottom-0 w-full h-[3px] bg-buttonYellow animate-[scaleX_0.6s_ease-out_forwards] origin-left"></span>
+          </span>
+          . Le spore presenti nell'aria possono causare{" "}
           <strong>allergie, disturbi respiratori</strong> e peggiorare patologie come{" "}
           <strong>asma e bronchiti</strong>, soprattutto nei soggetti più vulnerabili.
         </p>
