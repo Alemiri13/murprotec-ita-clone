@@ -1,4 +1,27 @@
+import { useEffect, useRef, useState } from "react";
+
 export const HealthWarning = () => {
+  const [isVisible, setIsVisible] = useState(false);
+  const textRef = useRef<HTMLSpanElement>(null);
+
+  useEffect(() => {
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setIsVisible(true);
+          observer.disconnect();
+        }
+      },
+      { threshold: 0.5 }
+    );
+
+    if (textRef.current) {
+      observer.observe(textRef.current);
+    }
+
+    return () => observer.disconnect();
+  }, []);
+
   return (
     <section className="py-16 bg-background">
       <div className="max-w-4xl mx-auto px-4">
@@ -8,9 +31,13 @@ export const HealthWarning = () => {
         
         <p className="text-center text-foreground text-lg leading-relaxed mb-10 animate-fade-in">
           <strong>Umidità e muffa</strong> negli ambienti interni non sono solo un problema estetico, ma un{" "}
-          <span className="relative inline-block font-bold">
+          <span ref={textRef} className="relative inline-block font-bold">
             rischio concreto per la salute
-            <span className="absolute left-0 bottom-0 w-full h-[3px] bg-buttonYellow animate-[scaleX_0.6s_ease-out_forwards] origin-left"></span>
+            <span 
+              className={`absolute left-0 bottom-0 w-full h-[3px] bg-buttonYellow origin-left transition-transform duration-700 ease-out ${
+                isVisible ? "scale-x-100" : "scale-x-0"
+              }`}
+            ></span>
           </span>
           . Le spore presenti nell'aria possono causare{" "}
           <strong>allergie, disturbi respiratori</strong> e peggiorare patologie come{" "}
