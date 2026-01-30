@@ -1,25 +1,41 @@
 import { useEffect, useRef, useState } from "react";
 
 export const HealthWarning = () => {
-  const [isVisible, setIsVisible] = useState(false);
+  const [progress, setProgress] = useState(0);
   const textRef = useRef<HTMLSpanElement>(null);
 
   useEffect(() => {
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting) {
-          setIsVisible(true);
-          observer.disconnect();
-        }
-      },
-      { threshold: 0.5 }
-    );
+    const handleScroll = () => {
+      if (!textRef.current) return;
 
-    if (textRef.current) {
-      observer.observe(textRef.current);
-    }
+      const rect = textRef.current.getBoundingClientRect();
+      const windowHeight = window.innerHeight;
+      
+      // Calculate progress based on element position in viewport
+      // When element enters from bottom: progress starts at 0
+      // When element is at center: progress is 0.5
+      // When element passes center going up: progress reaches 1
+      const elementCenter = rect.top + rect.height / 2;
+      const viewportCenter = windowHeight / 2;
+      
+      // Start animation when element is in lower third, complete when in upper third
+      const startPoint = windowHeight * 0.8;
+      const endPoint = windowHeight * 0.3;
+      
+      let newProgress = 0;
+      if (elementCenter <= startPoint && elementCenter >= endPoint) {
+        newProgress = (startPoint - elementCenter) / (startPoint - endPoint);
+      } else if (elementCenter < endPoint) {
+        newProgress = 1;
+      }
+      
+      setProgress(Math.max(0, Math.min(1, newProgress)));
+    };
 
-    return () => observer.disconnect();
+    window.addEventListener("scroll", handleScroll, { passive: true });
+    handleScroll(); // Initial check
+
+    return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
   return (
@@ -34,9 +50,8 @@ export const HealthWarning = () => {
           <span ref={textRef} className="relative inline-block font-bold">
             rischio concreto per la salute
             <span 
-              className={`absolute left-0 bottom-0 w-full h-[3px] bg-buttonYellow origin-left transition-transform duration-700 ease-out ${
-                isVisible ? "scale-x-100" : "scale-x-0"
-              }`}
+              className="absolute left-0 bottom-0 w-full h-[3px] bg-buttonYellow origin-left"
+              style={{ transform: `scaleX(${progress})` }}
             ></span>
           </span>
           . Le spore presenti nell'aria possono causare{" "}
