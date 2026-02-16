@@ -6,7 +6,7 @@ import garanzia30Anni from "@/assets/30-anni-garanzia.png";
 export const FooterRoma = () => {
   return (
     <footer className="bg-black text-white py-8 relative overflow-hidden" style={{
-      backgroundImage: 'linear-gradient(90deg, #000000 0%, #1a237e 25%, #000000 50%, #1a237e 75%, #000000 100%)',
+      backgroundImage: 'linear-gradient(90deg, #000000 0%, #262A5E 25%, #000000 50%, #262A5E 75%, #000000 100%)',
     }}>
       <div 
         className="absolute inset-0 opacity-20"
@@ -34,7 +34,7 @@ export const FooterRoma = () => {
           </div>
           <div style={{
             backgroundColor: 'white',
-            border: '3px solid #FFC000',
+            border: '3px solid #F8DB0C',
             borderRadius: '12px',
             padding: '12px',
             display: 'flex',
