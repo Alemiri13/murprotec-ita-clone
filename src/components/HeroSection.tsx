@@ -63,14 +63,14 @@ export const HeroSection = () => {
         {/* Left side - Promo box */}
         <div className="w-full lg:hidden order-1 mb-4 md:mb-6 px-2 sm:px-0 flex justify-center">
           <div style={{
-            background: 'linear-gradient(to bottom, rgba(38, 42, 94, 0.85) 0%, rgba(0, 0, 0, 0.85) 100%)',
+            background: 'linear-gradient(to bottom, #262A5E 0%, #306DB4 100%)',
             borderRadius: '12px',
             padding: '24px 16px sm:28px sm:20px md:32px md:24px',
             maxWidth: '340px',
             width: '100%',
           }}>
             <h3 className="text-center text-xl sm:text-2xl md:text-3xl font-bold text-white mb-3 md:mb-4 leading-tight pt-4 md:pt-6 pb-4 md:pb-6">
-              Approfitta dello<br /><span style={{ color: '#FFC000' }}>sconto del 15%</span> in caso<br />di conferma ordine in<br />prima visita
+              Approfitta dello<br /><span style={{ color: '#F8DB0C' }}>sconto del 15%</span> in caso<br />di conferma ordine in<br />prima visita
             </h3>
             <div className="space-y-2 md:space-y-3 mb-4 md:mb-6 flex flex-col items-center">
               <div className="flex items-start gap-2 w-64">
@@ -105,8 +105,8 @@ export const HeroSection = () => {
                 justifyContent: 'center',
                 minHeight: '50px',
                 textAlign: 'center',
-                border: '2px solid #FFC000',
-                boxShadow: '0 0 8px rgba(255, 192, 0, 0.3)',
+                border: '2px solid #F8DB0C',
+                boxShadow: '0 0 8px rgba(248, 219, 12, 0.3)',
               }}>
                 <img 
                   src={logoEuropa}
@@ -124,8 +124,8 @@ export const HeroSection = () => {
                 justifyContent: 'center',
                 minHeight: '50px',
                 textAlign: 'center',
-                border: '2px solid #FFC000',
-                boxShadow: '0 0 8px rgba(255, 192, 0, 0.3)',
+                border: '2px solid #F8DB0C',
+                boxShadow: '0 0 8px rgba(248, 219, 12, 0.3)',
               }}>
                 <img 
                   src={anni70}
@@ -143,8 +143,8 @@ export const HeroSection = () => {
                 justifyContent: 'center',
                 minHeight: '60px',
                 textAlign: 'center',
-                border: '2px solid #FFC000',
-                boxShadow: '0 0 8px rgba(255, 192, 0, 0.3)',
+                border: '2px solid #F8DB0C',
+                boxShadow: '0 0 8px rgba(248, 219, 12, 0.3)',
               }}>
                 <img 
                   src={garanzia30Anni}
@@ -158,12 +158,12 @@ export const HeroSection = () => {
         
         {/* Tablet/Desktop - Left side - Promo box */}
         <div className="hidden lg:block w-full lg:w-80 xl:w-96 flex-shrink-0" style={{
-          background: 'linear-gradient(to bottom, rgba(38, 42, 94, 0.85) 0%, rgba(0, 0, 0, 0.85) 100%)',
+          background: 'linear-gradient(to bottom, #262A5E 0%, #306DB4 100%)',
           borderRadius: '12px',
           padding: '32px 24px',
         }}>
           <h3 className="text-xl lg:text-2xl font-bold text-white mb-4 leading-tight">
-            Approfitta dello<br /><span style={{ color: '#FFC000' }}>sconto del 15%</span> in caso<br />di conferma ordine in<br />prima visita
+            Approfitta dello<br /><span style={{ color: '#F8DB0C' }}>sconto del 15%</span> in caso<br />di conferma ordine in<br />prima visita
           </h3>
           <div className="space-y-3 mb-8">
             <div className="flex items-start gap-2">
@@ -198,8 +198,8 @@ export const HeroSection = () => {
               justifyContent: 'center',
               minHeight: '85px',
               textAlign: 'center',
-              border: '3px solid #FFC000',
-              boxShadow: '0 0 12px rgba(255, 192, 0, 0.3)',
+              border: '3px solid #F8DB0C',
+              boxShadow: '0 0 12px rgba(248, 219, 12, 0.3)',
             }}>
               <img 
                 src={logoEuropa}
@@ -217,8 +217,8 @@ export const HeroSection = () => {
               justifyContent: 'center',
               minHeight: '90px',
               textAlign: 'center',
-              border: '3px solid #FFC000',
-              boxShadow: '0 0 12px rgba(255, 192, 0, 0.3)',
+              border: '3px solid #F8DB0C',
+              boxShadow: '0 0 12px rgba(248, 219, 12, 0.3)',
             }}>
               <img 
                 src={anni70}
@@ -236,8 +236,8 @@ export const HeroSection = () => {
               justifyContent: 'center',
               minHeight: '90px',
               textAlign: 'center',
-              border: '3px solid #FFC000',
-              boxShadow: '0 0 12px rgba(255, 192, 0, 0.3)',
+              border: '3px solid #F8DB0C',
+              boxShadow: '0 0 12px rgba(248, 219, 12, 0.3)',
             }}>
               <img 
                 src={garanzia30Anni}
@@ -253,7 +253,7 @@ export const HeroSection = () => {
             <div
               className="rounded-xl p-3 sm:p-4 md:p-4 lg:p-4 shadow-2xl"
               style={{
-                background: 'linear-gradient(to bottom, #262A5E 0%, #000000 100%)'
+                background: 'linear-gradient(to bottom, #262A5E 0%, #306DB4 100%)'
               }}
             >
               <img 
@@ -352,8 +352,8 @@ export const HeroSection = () => {
                   className="w-16 h-16 md:w-16 md:h-16 lg:w-20 lg:h-20 rounded-lg"
                   style={{
                     border: '3px solid',
-                    borderColor: '#FFC000',
-                    boxShadow: '0 0 12px rgba(255, 192, 0, 0.3)',
+                    borderColor: '#F8DB0C',
+                    boxShadow: '0 0 12px rgba(248, 219, 12, 0.3)',
                   }}
                   loading="lazy"
                 />

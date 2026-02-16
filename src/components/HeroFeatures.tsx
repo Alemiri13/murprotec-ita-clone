@@ -16,21 +16,21 @@ export const HeroFeatures = () => {
                   <div className="bg-accent rounded-full p-2 flex-shrink-0 mt-0.5">
                     <Check className="w-4 md:w-5 h-4 md:h-5 text-accent-foreground" />
                   </div>
-                  <p className="text-sm md:text-base font-semibold text-gray-800">Fino a 30 anni di garanzia certificata</p>
+                  <p className="text-sm md:text-base font-semibold text-foreground">Fino a 30 anni di garanzia certificata</p>
                 </div>
-                <p className="text-xs text-gray-600 ml-10 md:ml-12 mt-1">*Per gli interventi contro la risalita capillare</p>
+                <p className="text-xs text-foreground ml-10 md:ml-12 mt-1">*Per gli interventi contro la risalita capillare</p>
               </div>
               <div className="flex items-start gap-3">
                 <div className="bg-accent rounded-full p-2 flex-shrink-0 mt-0.5">
                   <Check className="w-4 md:w-5 h-4 md:h-5 text-accent-foreground" />
                 </div>
-                <p className="text-sm md:text-base font-semibold text-gray-800">Più di 70 anni di esperienza</p>
+                <p className="text-sm md:text-base font-semibold text-foreground">Più di 70 anni di esperienza</p>
               </div>
               <div className="flex items-start gap-3">
                 <div className="bg-accent rounded-full p-2 flex-shrink-0 mt-0.5">
                   <Check className="w-4 md:w-5 h-4 md:h-5 text-accent-foreground" />
                 </div>
-                <p className="text-sm md:text-base font-semibold text-gray-800">Più di 19.000 clienti soddisfatti nel 2025</p>
+                <p className="text-sm md:text-base font-semibold text-foreground">Più di 19.000 clienti soddisfatti nel 2025</p>
               </div>
             </div>
 
@@ -45,7 +45,7 @@ export const HeroFeatures = () => {
             </div>
 
             <div className="flex items-center">
-              <p className="text-sm md:text-base font-semibold text-gray-800 leading-relaxed">
+              <p className="text-sm md:text-base font-semibold text-foreground leading-relaxed">
                 "Grazie all'esperienza dei nostri tecnici e ad una diagnosi approfondita, siamo in grado di risalire velocemente alla causa e proporti la soluzione più adeguata, in base alla gravità del danno e alla tipologia dell'immobile."
               </p>
             </div>
